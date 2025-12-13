@@ -1,5 +1,5 @@
-#ifndef MYPYC_NATIVE_83808869364a34eb2637_H
-#define MYPYC_NATIVE_83808869364a34eb2637_H
+#ifndef MYPYC_NATIVE_7d4736dea06f96865f11_H
+#define MYPYC_NATIVE_7d4736dea06f96865f11_H
 #include <Python.h>
 #include <CPy.h>
 #ifndef MYPYC_DECLARED_tuple_T3CIO
@@ -84,6 +84,15 @@ typedef struct tuple_T4OOOO {
 } tuple_T4OOOO;
 #endif
 
+#ifndef MYPYC_DECLARED_tuple_T3FIO
+#define MYPYC_DECLARED_tuple_T3FIO
+typedef struct tuple_T3FIO {
+    double f0;
+    CPyTagged f1;
+    PyObject *f2;
+} tuple_T3FIO;
+#endif
+
 #ifndef MYPYC_DECLARED_tuple_T2IO
 #define MYPYC_DECLARED_tuple_T2IO
 typedef struct tuple_T2IO {
@@ -113,15 +122,6 @@ typedef struct tuple_T10OOOOOOOOOO {
     PyObject *f8;
     PyObject *f9;
 } tuple_T10OOOOOOOOOO;
-#endif
-
-#ifndef MYPYC_DECLARED_tuple_T3FIO
-#define MYPYC_DECLARED_tuple_T3FIO
-typedef struct tuple_T3FIO {
-    double f0;
-    CPyTagged f1;
-    PyObject *f2;
-} tuple_T3FIO;
 #endif
 
 #ifndef MYPYC_DECLARED_tuple_T3FOO
@@ -596,6 +596,43 @@ typedef struct {
     PyObject *___mypyc_temp__22;
     PyObject *___mypyc_generator_attribute__p;
 } dank_mids___helpers____gather___first_completed_genObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} dank_mids___helpers____rate_limit_____mypyc_lambda__0_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    PyObject *___mypyc_generator_attribute__endpoint;
+    int32_t ___mypyc_next_label__;
+    PyObject *___mypyc_generator_attribute__existing;
+    PyObject *___mypyc_temp__0;
+    tuple_T3OOO ___mypyc_temp__1;
+    PyObject *___mypyc_generator_attribute__task;
+    PyObject *___mypyc_temp__2;
+    tuple_T3OOO ___mypyc_temp__3;
+} dank_mids___helpers____rate_limit___rate_limit_inactive_genObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    PyObject *___mypyc_generator_attribute__endpoint;
+    int32_t ___mypyc_next_label__;
+    PyObject *___mypyc_generator_attribute__waiters;
+    tuple_T3FIO ___mypyc_generator_attribute__last_waiter_tuple;
+    PyObject *___mypyc_generator_attribute__last_waiter;
+    PyObject *___mypyc_temp__4;
+    tuple_T3OOO ___mypyc_temp__5;
+    tuple_T3OOO ___mypyc_temp__6;
+    CPyTagged ___mypyc_temp__7;
+    CPyTagged ___mypyc_temp__8;
+    PyObject *___mypyc_generator_attribute___;
+    PyObject *___mypyc_temp__9;
+    tuple_T3OOO ___mypyc_temp__10;
+} dank_mids___helpers____rate_limit_____rate_limit_inactive_genObject;
 
 typedef struct {
     PyObject_HEAD
