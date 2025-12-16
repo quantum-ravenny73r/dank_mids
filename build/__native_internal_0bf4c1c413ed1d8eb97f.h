@@ -1,12 +1,12 @@
-#ifndef MYPYC_LIBRT_INTERNAL_521ed8d33dbb3a698d71_H
-#define MYPYC_LIBRT_INTERNAL_521ed8d33dbb3a698d71_H
+#ifndef MYPYC_LIBRT_INTERNAL_0bf4c1c413ed1d8eb97f_H
+#define MYPYC_LIBRT_INTERNAL_0bf4c1c413ed1d8eb97f_H
 #include <Python.h>
 #include <CPy.h>
-#include "__native_521ed8d33dbb3a698d71.h"
+#include "__native_0bf4c1c413ed1d8eb97f.h"
 
 int CPyGlobalsInit(void);
 
-extern PyObject *CPyStatics[1284];
+extern PyObject *CPyStatics[1290];
 extern const char * const CPyLit_Str[];
 extern const char * const CPyLit_Bytes[];
 extern const char * const CPyLit_Int[];
@@ -58,6 +58,9 @@ extern CPyModule *CPyModule_logging;
 extern CPyModule *CPyModule_re;
 extern CPyModule *CPyModule_aiohttp___client_exceptions;
 extern PyObject *CPyStatic__logging___globals;
+extern CPyModule *CPyModule_dank_mids____tasks__internal;
+extern CPyModule *CPyModule_dank_mids____tasks;
+extern PyObject *CPyStatic__tasks___globals;
 extern CPyModule *CPyModule_dank_mids____uid__internal;
 extern CPyModule *CPyModule_dank_mids____uid;
 extern PyObject *CPyStatic__uid___globals;
@@ -313,6 +316,12 @@ extern CPyTagged CPyStatic__logging___INFO;
 extern CPyTagged CPyStatic__logging___DEBUG;
 extern CPyTagged CPyStatic__logging___NOTSET;
 extern char CPyDef__logging_____top_level__(void);
+extern PyObject *CPyStatic__tasks___BATCH_TASKS;
+extern PyObject *CPyStatic__tasks___logger;
+extern PyObject *CPyStatic__tasks___log_task_exception;
+extern char CPyDef__tasks___batch_done_callback(PyObject *cpy_r_t);
+extern PyObject *CPyPy__tasks___batch_done_callback(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef__tasks_____top_level__(void);
 extern PyTypeObject *CPyType__uid___UIDGenerator;
 extern PyObject *CPyDef__uid___UIDGenerator(void);
 extern char CPyDef__uid___UIDGenerator_____init__(PyObject *cpy_r_self);

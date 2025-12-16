@@ -1,5 +1,5 @@
-#ifndef MYPYC_NATIVE_521ed8d33dbb3a698d71_H
-#define MYPYC_NATIVE_521ed8d33dbb3a698d71_H
+#ifndef MYPYC_NATIVE_0bf4c1c413ed1d8eb97f_H
+#define MYPYC_NATIVE_0bf4c1c413ed1d8eb97f_H
 #include <Python.h>
 #include <CPy.h>
 #ifndef MYPYC_DECLARED_tuple_T3CIO
