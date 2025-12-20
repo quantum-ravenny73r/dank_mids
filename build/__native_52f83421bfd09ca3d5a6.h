@@ -1,5 +1,5 @@
-#ifndef MYPYC_NATIVE_e7b95fc71f7e12c4f724_H
-#define MYPYC_NATIVE_e7b95fc71f7e12c4f724_H
+#ifndef MYPYC_NATIVE_52f83421bfd09ca3d5a6_H
+#define MYPYC_NATIVE_52f83421bfd09ca3d5a6_H
 #include <Python.h>
 #include <CPy.h>
 #ifndef MYPYC_DECLARED_tuple_T3CIO
@@ -1005,6 +1005,15 @@ typedef struct {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
+    PyObject *__lock;
+    PyObject *__owner;
+    CPyTagged __count;
+    PyObject *__name;
+} dank_mids___lock___AlertingRLockObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
     PyObject *__daemon;
 } dank_mids___stats____StatsLoggerObject;
 
@@ -1185,14 +1194,13 @@ typedef struct {
     PyObject *___mypyc_generator_attribute__self;
     int32_t ___mypyc_next_label__;
     PyObject *___mypyc_temp__25;
-    PyObject *___mypyc_temp__26;
-    char ___mypyc_temp__27;
+    char ___mypyc_temp__26;
     PyObject *___mypyc_generator_attribute__multicalls;
     PyObject *___mypyc_generator_attribute__rpc_calls;
-    tuple_T3OOO ___mypyc_temp__28;
+    tuple_T3OOO ___mypyc_temp__27;
     PyObject *___mypyc_generator_attribute__batch;
-    PyObject *___mypyc_temp__29;
-    tuple_T3OOO ___mypyc_temp__30;
+    PyObject *___mypyc_temp__28;
+    tuple_T3OOO ___mypyc_temp__29;
 } dank_mids___controller___execute_batch_DankMiddlewareController_genObject;
 
 #endif

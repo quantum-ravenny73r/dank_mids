@@ -1,12 +1,12 @@
-#ifndef MYPYC_LIBRT_INTERNAL_e7b95fc71f7e12c4f724_H
-#define MYPYC_LIBRT_INTERNAL_e7b95fc71f7e12c4f724_H
+#ifndef MYPYC_LIBRT_INTERNAL_52f83421bfd09ca3d5a6_H
+#define MYPYC_LIBRT_INTERNAL_52f83421bfd09ca3d5a6_H
 #include <Python.h>
 #include <CPy.h>
-#include "__native_e7b95fc71f7e12c4f724.h"
+#include "__native_52f83421bfd09ca3d5a6.h"
 
 int CPyGlobalsInit(void);
 
-extern PyObject *CPyStatics[1364];
+extern PyObject *CPyStatics[1369];
 extern const char * const CPyLit_Str[];
 extern const char * const CPyLit_Bytes[];
 extern const char * const CPyLit_Int[];
@@ -62,7 +62,8 @@ extern PyObject *CPyStatic__tasks___globals;
 extern CPyModule *CPyModule_dank_mids____uid__internal;
 extern CPyModule *CPyModule_dank_mids____uid;
 extern PyObject *CPyStatic__uid___globals;
-extern CPyModule *CPyModule_dank_mids___helpers____lock;
+extern CPyModule *CPyModule_dank_mids___lock__internal;
+extern CPyModule *CPyModule_dank_mids___lock;
 extern CPyModule *CPyModule_dank_mids____vendor___aiolimiter___src___aiolimiter__internal;
 extern CPyModule *CPyModule_dank_mids____vendor___aiolimiter___src___aiolimiter;
 extern PyObject *CPyStatic_aiolimiter___globals;
@@ -82,8 +83,8 @@ extern CPyModule *CPyModule_pathlib;
 extern CPyModule *CPyModule_dank_mids____web3___abi__internal;
 extern CPyModule *CPyModule_dank_mids____web3___abi;
 extern PyObject *CPyStatic_abi___globals;
-extern CPyModule *CPyModule_dataclasses;
 extern CPyModule *CPyModule_collections___abc;
+extern CPyModule *CPyModule_dataclasses;
 extern CPyModule *CPyModule_faster_eth_abi;
 extern CPyModule *CPyModule_faster_eth_abi___grammar;
 extern CPyModule *CPyModule_dank_mids____web3___formatters__internal;
@@ -97,8 +98,6 @@ extern CPyModule *CPyModule_web3___types;
 extern CPyModule *CPyModule_dank_mids___brownie_patch__internal;
 extern CPyModule *CPyModule_dank_mids___brownie_patch;
 extern PyObject *CPyStatic_brownie_patch___globals;
-extern CPyModule *CPyModule_contextlib;
-extern CPyModule *CPyModule_web3___eth;
 extern CPyModule *CPyModule_dank_mids___helpers__internal;
 extern CPyModule *CPyModule_dank_mids___helpers;
 extern CPyModule *CPyModule_dank_mids___brownie_patch___types__internal;
@@ -147,7 +146,6 @@ extern CPyModule *CPyModule_dank_mids___helpers___future;
 extern PyObject *CPyStatic__codec___globals;
 extern CPyModule *CPyModule_msgspec;
 extern CPyModule *CPyModule_faster_eth_abi___abi;
-extern CPyModule *CPyModule_faster_eth_abi___encoding;
 extern CPyModule *CPyModule_msgspec___json;
 extern CPyModule *CPyModule_dank_mids___helpers____errors__internal;
 extern CPyModule *CPyModule_dank_mids___helpers____errors;
@@ -180,12 +178,14 @@ extern PyObject *CPyStatic_lru_cache___globals;
 extern CPyModule *CPyModule_dank_mids___helpers___method__internal;
 extern CPyModule *CPyModule_dank_mids___helpers___method;
 extern PyObject *CPyStatic_method___globals;
+extern PyObject *CPyStatic_lock___globals;
+extern CPyModule *CPyModule_time;
+extern CPyModule *CPyModule__thread;
 extern CPyModule *CPyModule_dank_mids___stats__internal;
 extern CPyModule *CPyModule_dank_mids___stats;
 extern PyObject *CPyStatic_stats___globals;
 extern CPyModule *CPyModule_concurrent___futures;
 extern CPyModule *CPyModule_copy;
-extern CPyModule *CPyModule_time;
 extern CPyModule *CPyModule_typed_envs___registry;
 extern PyObject *CPyStatic_constants___globals;
 extern CPyModule *CPyModule_dank_mids___controller__internal;
@@ -193,7 +193,6 @@ extern CPyModule *CPyModule_dank_mids___controller;
 extern PyObject *CPyStatic_controller___globals;
 extern CPyModule *CPyModule_eth_retry;
 extern CPyModule *CPyModule_cchecksum;
-extern CPyModule *CPyModule_eth_typing___evm;
 extern CPyModule *CPyModule_multicall___multicall;
 extern CPyModule *CPyModule_web3;
 extern CPyModule *CPyModule_dank_mids___exceptions;
@@ -1168,10 +1167,10 @@ extern PyObject *CPyDef_hashing____to_tuple_obj___register(PyObject *cpy_r___myp
 extern PyObject *CPyPy_hashing____to_tuple_obj___register(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern PyObject *CPyDef_hashing____to_tuple(PyObject *cpy_r_value);
 extern PyObject *CPyPy_hashing____to_tuple(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
-extern PyObject *CPyDef_hashing_______160(PyObject *cpy_r_value);
-extern PyObject *CPyPy_hashing_______160(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
-extern PyObject *CPyDef_hashing_______165(PyObject *cpy_r_value);
-extern PyObject *CPyPy_hashing_______165(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_hashing_______153(PyObject *cpy_r_value);
+extern PyObject *CPyPy_hashing_______153(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_hashing_______158(PyObject *cpy_r_value);
+extern PyObject *CPyPy_hashing_______158(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern char CPyDef_hashing_____top_level__(void);
 extern PyTypeObject *CPyType_lru_cache___lru_cache_lite_env;
 extern PyObject *CPyDef_lru_cache___lru_cache_lite_env(void);
@@ -1204,6 +1203,30 @@ extern PyObject *CPyPy_method___get_len(PyObject *self, PyObject *const *args, s
 extern char CPyDef_method___should_batch(PyObject *cpy_r_method);
 extern PyObject *CPyPy_method___should_batch(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern char CPyDef_method_____top_level__(void);
+extern PyObject *CPyStatic_lock___logger;
+extern PyObject *CPyStatic_lock___get_ident;
+extern PyObject *CPyStatic_lock___time;
+extern PyTypeObject *CPyType_lock___AlertingRLock;
+extern PyObject *CPyDef_lock___AlertingRLock(PyObject *cpy_r_name);
+extern char CPyDef_lock___AlertingRLock_____init__(PyObject *cpy_r_self, PyObject *cpy_r_name);
+extern PyObject *CPyPy_lock___AlertingRLock_____init__(PyObject *self, PyObject *args, PyObject *kw);
+extern char CPyDef_lock___AlertingRLock_____enter__(PyObject *cpy_r_self);
+extern PyObject *CPyPy_lock___AlertingRLock_____enter__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_lock___AlertingRLock_____exit__(PyObject *cpy_r_self, PyObject *cpy_r_t, PyObject *cpy_r_v, PyObject *cpy_r_tb);
+extern PyObject *CPyPy_lock___AlertingRLock_____exit__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_lock___AlertingRLock___acquire(PyObject *cpy_r_self, char cpy_r_blocking, double cpy_r_timeout, uint32_t cpy_r___bitmap);
+extern PyObject *CPyPy_lock___AlertingRLock___acquire(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_lock___AlertingRLock___release(PyObject *cpy_r_self);
+extern PyObject *CPyPy_lock___AlertingRLock___release(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_lock___AlertingRLock___locked(PyObject *cpy_r_self);
+extern PyObject *CPyPy_lock___AlertingRLock___locked(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_lock___AlertingRLock____acquire_restore(PyObject *cpy_r_self, tuple_T2IO cpy_r_state);
+extern PyObject *CPyPy_lock___AlertingRLock____acquire_restore(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern tuple_T2IO CPyDef_lock___AlertingRLock____release_save(PyObject *cpy_r_self);
+extern PyObject *CPyPy_lock___AlertingRLock____release_save(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_lock___AlertingRLock____is_owned(PyObject *cpy_r_self);
+extern PyObject *CPyPy_lock___AlertingRLock____is_owned(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_lock_____top_level__(void);
 extern PyObject *CPyStatic_stats____ENVS;
 extern PyObject *CPyStatic_stats___yield_to_loop;
 extern PyObject *CPyStatic_stats____SentryExporter___metrics;
