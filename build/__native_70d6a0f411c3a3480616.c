@@ -84464,7 +84464,7 @@ CPyTagged CPyDef_method___get_len(PyObject *cpy_r_method) {
     if (!cpy_r_r1) goto CPyL2;
     return 10;
 CPyL2: ;
-    cpy_r_r2 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* frozenset({'eth_getTransaction', 'eth_getCode'}) */
+    cpy_r_r2 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* frozenset({'eth_getCode', 'eth_getTransaction'}) */
     cpy_r_r3 = PySet_Contains(cpy_r_r2, cpy_r_method);
     cpy_r_r4 = cpy_r_r3 >= 0;
     if (unlikely(!cpy_r_r4)) {
@@ -86598,79 +86598,71 @@ char CPyDef_lock_____top_level__(void) {
     PyObject *cpy_r_r32;
     PyObject *cpy_r_r33;
     PyObject *cpy_r_r34;
-    PyObject *cpy_r_r35;
-    PyObject *cpy_r_r36;
+    PyObject **cpy_r_r36;
     PyObject *cpy_r_r37;
     PyObject *cpy_r_r38;
     PyObject *cpy_r_r39;
     PyObject *cpy_r_r40;
-    PyObject *cpy_r_r41;
-    PyObject *cpy_r_r42;
-    PyObject **cpy_r_r44;
-    PyObject *cpy_r_r45;
-    PyObject *cpy_r_r46;
-    PyObject *cpy_r_r47;
+    int32_t cpy_r_r41;
+    char cpy_r_r42;
+    PyObject *cpy_r_r43;
+    PyObject *cpy_r_r44;
+    char cpy_r_r45;
+    PyObject **cpy_r_r47;
     PyObject *cpy_r_r48;
-    int32_t cpy_r_r49;
-    char cpy_r_r50;
-    PyObject *cpy_r_r51;
-    PyObject *cpy_r_r52;
-    char cpy_r_r53;
-    PyObject **cpy_r_r55;
+    PyObject *cpy_r_r49;
+    PyObject *cpy_r_r50;
+    int32_t cpy_r_r51;
+    char cpy_r_r52;
+    PyObject *cpy_r_r53;
+    PyObject *cpy_r_r54;
+    PyObject *cpy_r_r55;
     PyObject *cpy_r_r56;
     PyObject *cpy_r_r57;
-    PyObject *cpy_r_r58;
-    int32_t cpy_r_r59;
-    char cpy_r_r60;
+    int32_t cpy_r_r58;
+    char cpy_r_r59;
+    PyObject *cpy_r_r60;
     PyObject *cpy_r_r61;
     PyObject *cpy_r_r62;
     PyObject *cpy_r_r63;
     PyObject *cpy_r_r64;
     PyObject *cpy_r_r65;
-    int32_t cpy_r_r66;
-    char cpy_r_r67;
-    PyObject *cpy_r_r68;
+    PyObject *cpy_r_r66;
+    int32_t cpy_r_r67;
+    char cpy_r_r68;
     PyObject *cpy_r_r69;
     PyObject *cpy_r_r70;
     PyObject *cpy_r_r71;
     PyObject *cpy_r_r72;
     PyObject *cpy_r_r73;
-    PyObject *cpy_r_r74;
-    int32_t cpy_r_r75;
-    char cpy_r_r76;
+    int32_t cpy_r_r74;
+    char cpy_r_r75;
+    PyObject *cpy_r_r76;
     PyObject *cpy_r_r77;
     PyObject *cpy_r_r78;
     PyObject *cpy_r_r79;
-    PyObject *cpy_r_r80;
+    char cpy_r_r80;
     PyObject *cpy_r_r81;
-    int32_t cpy_r_r82;
-    char cpy_r_r83;
+    PyObject *cpy_r_r82;
+    PyObject *cpy_r_r83;
     PyObject *cpy_r_r84;
     PyObject *cpy_r_r85;
     PyObject *cpy_r_r86;
-    PyObject *cpy_r_r87;
+    int32_t cpy_r_r87;
     char cpy_r_r88;
     PyObject *cpy_r_r89;
     PyObject *cpy_r_r90;
-    PyObject *cpy_r_r91;
-    PyObject *cpy_r_r92;
+    int32_t cpy_r_r91;
+    char cpy_r_r92;
     PyObject *cpy_r_r93;
     PyObject *cpy_r_r94;
-    int32_t cpy_r_r95;
-    char cpy_r_r96;
+    CPyPtr cpy_r_r95;
+    CPyPtr cpy_r_r96;
     PyObject *cpy_r_r97;
     PyObject *cpy_r_r98;
     int32_t cpy_r_r99;
     char cpy_r_r100;
-    PyObject *cpy_r_r101;
-    PyObject *cpy_r_r102;
-    CPyPtr cpy_r_r103;
-    CPyPtr cpy_r_r104;
-    PyObject *cpy_r_r105;
-    PyObject *cpy_r_r106;
-    int32_t cpy_r_r107;
-    char cpy_r_r108;
-    char cpy_r_r109;
+    char cpy_r_r101;
     cpy_r_r0 = CPyModule_builtins;
     cpy_r_r1 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r2 = cpy_r_r0 != cpy_r_r1;
@@ -86679,7 +86671,7 @@ char CPyDef_lock_____top_level__(void) {
     cpy_r_r4 = PyImport_Import(cpy_r_r3);
     if (unlikely(cpy_r_r4 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", -1, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
     CPyModule_builtins = cpy_r_r4;
     CPy_INCREF(CPyModule_builtins);
@@ -86697,254 +86689,232 @@ CPyL3: ;
     cpy_r_r13 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids/lock.py' */
     cpy_r_r14 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '<module>' */
     cpy_r_r15 = CPyImport_ImportMany(cpy_r_r11, cpy_r_r8, cpy_r_r12, cpy_r_r13, cpy_r_r14, cpy_r_r10);
-    if (!cpy_r_r15) goto CPyL33;
-    cpy_r_r16 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('LockType',) */
-    cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_thread' */
+    if (!cpy_r_r15) goto CPyL31;
+    cpy_r_r16 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('TracebackType',) */
+    cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'types' */
     cpy_r_r18 = CPyStatic_lock___globals;
     cpy_r_r19 = CPyImport_ImportFromMany(cpy_r_r17, cpy_r_r16, cpy_r_r16, cpy_r_r18);
     if (unlikely(cpy_r_r19 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    CPyModule__thread = cpy_r_r19;
-    CPy_INCREF(CPyModule__thread);
+    CPyModule_types = cpy_r_r19;
+    CPy_INCREF(CPyModule_types);
     CPy_DECREF(cpy_r_r19);
-    cpy_r_r20 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('_allocate_lock',) */
-    cpy_r_r21 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'threading' */
+    cpy_r_r20 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Final', 'TypeVar', 'final') */
+    cpy_r_r21 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'typing' */
     cpy_r_r22 = CPyStatic_lock___globals;
     cpy_r_r23 = CPyImport_ImportFromMany(cpy_r_r21, cpy_r_r20, cpy_r_r20, cpy_r_r22);
     if (unlikely(cpy_r_r23 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    CPyModule_threading = cpy_r_r23;
-    CPy_INCREF(CPyModule_threading);
+    CPyModule_typing = cpy_r_r23;
+    CPy_INCREF(CPyModule_typing);
     CPy_DECREF(cpy_r_r23);
-    cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('TracebackType',) */
-    cpy_r_r25 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'types' */
+    cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('getLogger',) */
+    cpy_r_r25 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._logging' */
     cpy_r_r26 = CPyStatic_lock___globals;
     cpy_r_r27 = CPyImport_ImportFromMany(cpy_r_r25, cpy_r_r24, cpy_r_r24, cpy_r_r26);
     if (unlikely(cpy_r_r27 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    CPyModule_types = cpy_r_r27;
-    CPy_INCREF(CPyModule_types);
+    CPyModule_dank_mids____logging = cpy_r_r27;
+    CPy_INCREF(CPyModule_dank_mids____logging);
     CPy_DECREF(cpy_r_r27);
-    cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Final', 'TypeVar', 'final') */
-    cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'typing' */
-    cpy_r_r30 = CPyStatic_lock___globals;
-    cpy_r_r31 = CPyImport_ImportFromMany(cpy_r_r29, cpy_r_r28, cpy_r_r28, cpy_r_r30);
+    cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'E' */
+    cpy_r_r29 = CPyModule_builtins;
+    cpy_r_r30 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Exception' */
+    cpy_r_r31 = CPyObject_GetAttr(cpy_r_r29, cpy_r_r30);
     if (unlikely(cpy_r_r31 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    CPyModule_typing = cpy_r_r31;
-    CPy_INCREF(CPyModule_typing);
+    cpy_r_r32 = CPyStatic_lock___globals;
+    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TypeVar' */
+    cpy_r_r34 = CPyDict_GetItem(cpy_r_r32, cpy_r_r33);
+    if (unlikely(cpy_r_r34 == NULL)) {
+        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
+        goto CPyL32;
+    }
+    PyObject *cpy_r_r35[2] = {cpy_r_r28, cpy_r_r31};
+    cpy_r_r36 = (PyObject **)&cpy_r_r35;
+    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('bound',) */
+    cpy_r_r38 = PyObject_Vectorcall(cpy_r_r34, cpy_r_r36, 1, cpy_r_r37);
+    CPy_DECREF(cpy_r_r34);
+    if (unlikely(cpy_r_r38 == NULL)) {
+        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
+        goto CPyL32;
+    }
     CPy_DECREF(cpy_r_r31);
-    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('getLogger',) */
-    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids._logging' */
-    cpy_r_r34 = CPyStatic_lock___globals;
-    cpy_r_r35 = CPyImport_ImportFromMany(cpy_r_r33, cpy_r_r32, cpy_r_r32, cpy_r_r34);
-    if (unlikely(cpy_r_r35 == NULL)) {
+    cpy_r_r39 = CPyStatic_lock___globals;
+    cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'E' */
+    cpy_r_r41 = CPyDict_SetItem(cpy_r_r39, cpy_r_r40, cpy_r_r38);
+    CPy_DECREF(cpy_r_r38);
+    cpy_r_r42 = cpy_r_r41 >= 0;
+    if (unlikely(!cpy_r_r42)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    CPyModule_dank_mids____logging = cpy_r_r35;
-    CPy_INCREF(CPyModule_dank_mids____logging);
-    CPy_DECREF(cpy_r_r35);
-    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'E' */
-    cpy_r_r37 = CPyModule_builtins;
-    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Exception' */
-    cpy_r_r39 = CPyObject_GetAttr(cpy_r_r37, cpy_r_r38);
-    if (unlikely(cpy_r_r39 == NULL)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
-    }
-    cpy_r_r40 = CPyStatic_lock___globals;
-    cpy_r_r41 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TypeVar' */
-    cpy_r_r42 = CPyDict_GetItem(cpy_r_r40, cpy_r_r41);
-    if (unlikely(cpy_r_r42 == NULL)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL34;
-    }
-    PyObject *cpy_r_r43[2] = {cpy_r_r36, cpy_r_r39};
-    cpy_r_r44 = (PyObject **)&cpy_r_r43;
-    cpy_r_r45 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('bound',) */
-    cpy_r_r46 = PyObject_Vectorcall(cpy_r_r42, cpy_r_r44, 1, cpy_r_r45);
-    CPy_DECREF(cpy_r_r42);
-    if (unlikely(cpy_r_r46 == NULL)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL34;
-    }
-    CPy_DECREF(cpy_r_r39);
-    cpy_r_r47 = CPyStatic_lock___globals;
-    cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'E' */
-    cpy_r_r49 = CPyDict_SetItem(cpy_r_r47, cpy_r_r48, cpy_r_r46);
-    CPy_DECREF(cpy_r_r46);
-    cpy_r_r50 = cpy_r_r49 >= 0;
-    if (unlikely(!cpy_r_r50)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
-    }
-    cpy_r_r51 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.AlertingRLock' */
-    cpy_r_r52 = CPyStatic__logging___getLogger;
-    if (likely(cpy_r_r52 != NULL)) goto CPyL16;
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.AlertingRLock' */
+    cpy_r_r44 = CPyStatic__logging___getLogger;
+    if (likely(cpy_r_r44 != NULL)) goto CPyL14;
     PyErr_SetString(PyExc_NameError, "value for final name \"getLogger\" was not set");
-    cpy_r_r53 = 0;
-    if (unlikely(!cpy_r_r53)) {
+    cpy_r_r45 = 0;
+    if (unlikely(!cpy_r_r45)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
     CPy_Unreachable();
-CPyL16: ;
-    PyObject *cpy_r_r54[1] = {cpy_r_r51};
-    cpy_r_r55 = (PyObject **)&cpy_r_r54;
-    cpy_r_r56 = PyObject_Vectorcall(cpy_r_r52, cpy_r_r55, 1, 0);
-    if (unlikely(cpy_r_r56 == NULL)) {
+CPyL14: ;
+    PyObject *cpy_r_r46[1] = {cpy_r_r43};
+    cpy_r_r47 = (PyObject **)&cpy_r_r46;
+    cpy_r_r48 = PyObject_Vectorcall(cpy_r_r44, cpy_r_r47, 1, 0);
+    if (unlikely(cpy_r_r48 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    CPyStatic_lock___logger = cpy_r_r56;
+    CPyStatic_lock___logger = cpy_r_r48;
     CPy_INCREF(CPyStatic_lock___logger);
-    cpy_r_r57 = CPyStatic_lock___globals;
-    cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'logger' */
-    cpy_r_r59 = CPyDict_SetItem(cpy_r_r57, cpy_r_r58, cpy_r_r56);
-    CPy_DECREF(cpy_r_r56);
-    cpy_r_r60 = cpy_r_r59 >= 0;
-    if (unlikely(!cpy_r_r60)) {
+    cpy_r_r49 = CPyStatic_lock___globals;
+    cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'logger' */
+    cpy_r_r51 = CPyDict_SetItem(cpy_r_r49, cpy_r_r50, cpy_r_r48);
+    CPy_DECREF(cpy_r_r48);
+    cpy_r_r52 = cpy_r_r51 >= 0;
+    if (unlikely(!cpy_r_r52)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    cpy_r_r61 = CPyModule_threading;
-    cpy_r_r62 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_ident' */
-    cpy_r_r63 = CPyObject_GetAttr(cpy_r_r61, cpy_r_r62);
-    if (unlikely(cpy_r_r63 == NULL)) {
+    cpy_r_r53 = CPyModule_threading;
+    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_ident' */
+    cpy_r_r55 = CPyObject_GetAttr(cpy_r_r53, cpy_r_r54);
+    if (unlikely(cpy_r_r55 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    CPyStatic_lock___get_ident = cpy_r_r63;
+    CPyStatic_lock___get_ident = cpy_r_r55;
     CPy_INCREF(CPyStatic_lock___get_ident);
-    cpy_r_r64 = CPyStatic_lock___globals;
-    cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_ident' */
-    cpy_r_r66 = CPyDict_SetItem(cpy_r_r64, cpy_r_r65, cpy_r_r63);
-    CPy_DECREF(cpy_r_r63);
-    cpy_r_r67 = cpy_r_r66 >= 0;
-    if (unlikely(!cpy_r_r67)) {
+    cpy_r_r56 = CPyStatic_lock___globals;
+    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'get_ident' */
+    cpy_r_r58 = CPyDict_SetItem(cpy_r_r56, cpy_r_r57, cpy_r_r55);
+    CPy_DECREF(cpy_r_r55);
+    cpy_r_r59 = cpy_r_r58 >= 0;
+    if (unlikely(!cpy_r_r59)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    cpy_r_r68 = CPyModule_threading;
-    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_RLock' */
-    cpy_r_r70 = CPyObject_GetAttr(cpy_r_r68, cpy_r_r69);
-    if (unlikely(cpy_r_r70 == NULL)) {
+    cpy_r_r60 = CPyModule_threading;
+    cpy_r_r61 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_RLock' */
+    cpy_r_r62 = CPyObject_GetAttr(cpy_r_r60, cpy_r_r61);
+    if (unlikely(cpy_r_r62 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'acquire' */
-    cpy_r_r72 = CPyObject_GetAttr(cpy_r_r70, cpy_r_r71);
-    CPy_DECREF(cpy_r_r70);
-    if (unlikely(cpy_r_r72 == NULL)) {
+    cpy_r_r63 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'acquire' */
+    cpy_r_r64 = CPyObject_GetAttr(cpy_r_r62, cpy_r_r63);
+    CPy_DECREF(cpy_r_r62);
+    if (unlikely(cpy_r_r64 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    cpy_r_r73 = CPyStatic_lock___globals;
-    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'acquire_lock' */
-    cpy_r_r75 = CPyDict_SetItem(cpy_r_r73, cpy_r_r74, cpy_r_r72);
-    CPy_DECREF(cpy_r_r72);
-    cpy_r_r76 = cpy_r_r75 >= 0;
-    if (unlikely(!cpy_r_r76)) {
+    cpy_r_r65 = CPyStatic_lock___globals;
+    cpy_r_r66 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'acquire_lock' */
+    cpy_r_r67 = CPyDict_SetItem(cpy_r_r65, cpy_r_r66, cpy_r_r64);
+    CPy_DECREF(cpy_r_r64);
+    cpy_r_r68 = cpy_r_r67 >= 0;
+    if (unlikely(!cpy_r_r68)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    cpy_r_r77 = CPyModule_time;
-    cpy_r_r78 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'time' */
-    cpy_r_r79 = CPyObject_GetAttr(cpy_r_r77, cpy_r_r78);
+    cpy_r_r69 = CPyModule_time;
+    cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'time' */
+    cpy_r_r71 = CPyObject_GetAttr(cpy_r_r69, cpy_r_r70);
+    if (unlikely(cpy_r_r71 == NULL)) {
+        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
+        goto CPyL31;
+    }
+    CPyStatic_lock___time = cpy_r_r71;
+    CPy_INCREF(CPyStatic_lock___time);
+    cpy_r_r72 = CPyStatic_lock___globals;
+    cpy_r_r73 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'time' */
+    cpy_r_r74 = CPyDict_SetItem(cpy_r_r72, cpy_r_r73, cpy_r_r71);
+    CPy_DECREF(cpy_r_r71);
+    cpy_r_r75 = cpy_r_r74 >= 0;
+    if (unlikely(!cpy_r_r75)) {
+        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
+        goto CPyL31;
+    }
+    cpy_r_r76 = NULL;
+    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.lock' */
+    cpy_r_r78 = (PyObject *)CPyType_lock___AlertingRLock_template;
+    cpy_r_r79 = CPyType_FromTemplate(cpy_r_r78, cpy_r_r76, cpy_r_r77);
     if (unlikely(cpy_r_r79 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
-    CPyStatic_lock___time = cpy_r_r79;
-    CPy_INCREF(CPyStatic_lock___time);
-    cpy_r_r80 = CPyStatic_lock___globals;
-    cpy_r_r81 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'time' */
-    cpy_r_r82 = CPyDict_SetItem(cpy_r_r80, cpy_r_r81, cpy_r_r79);
-    CPy_DECREF(cpy_r_r79);
-    cpy_r_r83 = cpy_r_r82 >= 0;
-    if (unlikely(!cpy_r_r83)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
-    }
-    cpy_r_r84 = NULL;
-    cpy_r_r85 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.lock' */
-    cpy_r_r86 = (PyObject *)CPyType_lock___AlertingRLock_template;
-    cpy_r_r87 = CPyType_FromTemplate(cpy_r_r86, cpy_r_r84, cpy_r_r85);
-    if (unlikely(cpy_r_r87 == NULL)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
-    }
-    cpy_r_r88 = CPyDef_lock___AlertingRLock_trait_vtable_setup();
-    if (unlikely(cpy_r_r88 == 2)) {
+    cpy_r_r80 = CPyDef_lock___AlertingRLock_trait_vtable_setup();
+    if (unlikely(cpy_r_r80 == 2)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", -1, CPyStatic_lock___globals);
-        goto CPyL35;
+        goto CPyL33;
     }
-    cpy_r_r89 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__mypyc_attrs__' */
-    cpy_r_r90 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_lock' */
-    cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_owner' */
-    cpy_r_r92 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_count' */
-    cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_name' */
-    cpy_r_r94 = PyTuple_Pack(4, cpy_r_r90, cpy_r_r91, cpy_r_r92, cpy_r_r93);
+    cpy_r_r81 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__mypyc_attrs__' */
+    cpy_r_r82 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_lock' */
+    cpy_r_r83 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_owner' */
+    cpy_r_r84 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_count' */
+    cpy_r_r85 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_name' */
+    cpy_r_r86 = PyTuple_Pack(4, cpy_r_r82, cpy_r_r83, cpy_r_r84, cpy_r_r85);
+    if (unlikely(cpy_r_r86 == NULL)) {
+        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
+        goto CPyL33;
+    }
+    cpy_r_r87 = PyObject_SetAttr(cpy_r_r79, cpy_r_r81, cpy_r_r86);
+    CPy_DECREF(cpy_r_r86);
+    cpy_r_r88 = cpy_r_r87 >= 0;
+    if (unlikely(!cpy_r_r88)) {
+        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
+        goto CPyL33;
+    }
+    CPyType_lock___AlertingRLock = (PyTypeObject *)cpy_r_r79;
+    CPy_INCREF(CPyType_lock___AlertingRLock);
+    cpy_r_r89 = CPyStatic_lock___globals;
+    cpy_r_r90 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AlertingRLock' */
+    cpy_r_r91 = PyDict_SetItem(cpy_r_r89, cpy_r_r90, cpy_r_r79);
+    CPy_DECREF(cpy_r_r79);
+    cpy_r_r92 = cpy_r_r91 >= 0;
+    if (unlikely(!cpy_r_r92)) {
+        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
+        goto CPyL31;
+    }
+    cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AlertingRLock' */
+    cpy_r_r94 = PyList_New(1);
     if (unlikely(cpy_r_r94 == NULL)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL35;
+        goto CPyL31;
     }
-    cpy_r_r95 = PyObject_SetAttr(cpy_r_r87, cpy_r_r89, cpy_r_r94);
-    CPy_DECREF(cpy_r_r94);
-    cpy_r_r96 = cpy_r_r95 >= 0;
-    if (unlikely(!cpy_r_r96)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL35;
-    }
-    CPyType_lock___AlertingRLock = (PyTypeObject *)cpy_r_r87;
-    CPy_INCREF(CPyType_lock___AlertingRLock);
+    cpy_r_r95 = (CPyPtr)&((PyListObject *)cpy_r_r94)->ob_item;
+    cpy_r_r96 = *(CPyPtr *)cpy_r_r95;
+    CPy_INCREF(cpy_r_r93);
+    *(PyObject * *)cpy_r_r96 = cpy_r_r93;
     cpy_r_r97 = CPyStatic_lock___globals;
-    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AlertingRLock' */
-    cpy_r_r99 = PyDict_SetItem(cpy_r_r97, cpy_r_r98, cpy_r_r87);
-    CPy_DECREF(cpy_r_r87);
+    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__all__' */
+    cpy_r_r99 = CPyDict_SetItem(cpy_r_r97, cpy_r_r98, cpy_r_r94);
+    CPy_DECREF_NO_IMM(cpy_r_r94);
     cpy_r_r100 = cpy_r_r99 >= 0;
     if (unlikely(!cpy_r_r100)) {
         CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
-    }
-    cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AlertingRLock' */
-    cpy_r_r102 = PyList_New(1);
-    if (unlikely(cpy_r_r102 == NULL)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
-    }
-    cpy_r_r103 = (CPyPtr)&((PyListObject *)cpy_r_r102)->ob_item;
-    cpy_r_r104 = *(CPyPtr *)cpy_r_r103;
-    CPy_INCREF(cpy_r_r101);
-    *(PyObject * *)cpy_r_r104 = cpy_r_r101;
-    cpy_r_r105 = CPyStatic_lock___globals;
-    cpy_r_r106 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__all__' */
-    cpy_r_r107 = CPyDict_SetItem(cpy_r_r105, cpy_r_r106, cpy_r_r102);
-    CPy_DECREF_NO_IMM(cpy_r_r102);
-    cpy_r_r108 = cpy_r_r107 >= 0;
-    if (unlikely(!cpy_r_r108)) {
-        CPy_AddTraceback("dank_mids/lock.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_lock___globals);
-        goto CPyL33;
+        goto CPyL31;
     }
     return 1;
+CPyL31: ;
+    cpy_r_r101 = 2;
+    return cpy_r_r101;
+CPyL32: ;
+    CPy_DecRef(cpy_r_r31);
+    goto CPyL31;
 CPyL33: ;
-    cpy_r_r109 = 2;
-    return cpy_r_r109;
-CPyL34: ;
-    CPy_DecRef(cpy_r_r39);
-    goto CPyL33;
-CPyL35: ;
-    CPy_DecRef(cpy_r_r87);
-    goto CPyL33;
+    CPy_DecRef(cpy_r_r79);
+    goto CPyL31;
 }
 
 static PyAsyncMethods middleware___dank_middleware_gen_as_async = {
@@ -114744,7 +114714,6 @@ int CPyGlobalsInit(void)
     CPyModule_builtins = Py_None;
     CPyModule_threading = Py_None;
     CPyModule_time = Py_None;
-    CPyModule__thread = Py_None;
     CPyModule_types = Py_None;
     CPyModule_typing = Py_None;
     CPyModule_dank_mids____logging = Py_None;
@@ -115020,17 +114989,17 @@ const char * const CPyLit_Str[] = {
     "\003\vclassmethod\004keys0__mypyc_singledispatch_main_function__to_tuple__",
     "\005\006object\bregistry\005clear\023web3.datastructures\025tupleize_lists_nested",
     "\005\016datastructures\023lru_cache_lite_wrap\005cache\tParamSpec\003__P",
-    "\003\031eth_getTransactionReceipt\022eth_getTransaction\veth_getCode",
+    "\003\031eth_getTransactionReceipt\veth_getCode\022eth_getTransaction",
     "\005\016eth_getBlockBy\017eth_blockNumber\veth_getLogs\006trace_\006debug_",
     "\004\016BYPASS_METHODS\aget_len\fshould_batch\aacquire",
     "\002 wtf\?! %s with name %s is locked!\037cannot release un-acquired lock",
-    "\a\arelease\005_time\021dank_mids/lock.py\bLockType\a_thread\016_allocate_lock\001E",
-    "\005\027dank_mids.AlertingRLock\tget_ident\006_RLock\facquire_lock\006_count",
-    "\003\027dank_mids/middleware.py\004Web3\030DankMiddlewareController",
-    "\004\024dank_mids.controller\017AsyncMiddleware\f_controllers\016current_thread",
-    "\004\017_current_thread$jsonrpc batch failed\njson batch id: \003jid\b | len: ",
-    "\005\020 | total calls: \vtotal_calls\001\n\020methods called: \rmethod_counts",
-    "\005\fisEnabledFor\rCOLLECT_STATS\006 took \f_log_nocheck\nevent_loop",
+    "\006\arelease\005_time\021dank_mids/lock.py\001E\027dank_mids.AlertingRLock\tget_ident",
+    "\005\006_RLock\facquire_lock\006_count\027dank_mids/middleware.py\004Web3",
+    "\003\030DankMiddlewareController\024dank_mids.controller\017AsyncMiddleware",
+    "\003\f_controllers\016current_thread\017_current_thread",
+    "\004$jsonrpc batch failed\njson batch id: \003jid\b | len: \020 | total calls: ",
+    "\005\vtotal_calls\001\n\020methods called: \rmethod_counts\fisEnabledFor",
+    "\004\rCOLLECT_STATS\006 took \f_log_nocheck\nevent_loop",
     "\003\033MULTICALL_DECODER_PROCESSES\005queue\031_StatsLogger debug daemon",
     "\001mValidationError when decoding response for %s. This *should* not impact your script. If it does, you\'ll know.",
     "\006\025my method and types: \flist types: \005deque\006maxlen\003sum\rdefault_value",
@@ -115128,49 +115097,48 @@ const char * const CPyLit_Int[] = {
 const double CPyLit_Float[] = {0};
 const double CPyLit_Complex[] = {0};
 const int CPyLit_Tuple[] = {
-    238, 1, 11, 1, 17, 1, 29, 9, 31, 32, 33, 34, 35, 36, 37, 38, 39, 3,
-    41, 41, 41, 1, 1150, 1, 44, 2, 20, 24, 2, 47, 48, 1, 50, 1, 52, 3, 32,
-    34, 39, 1, 69, 1, 34, 1, 77, 1, 79, 3, 130, 130, 130, 1, 1162, 4, 32,
+    236, 1, 11, 1, 17, 1, 29, 9, 31, 32, 33, 34, 35, 36, 37, 38, 39, 3,
+    41, 41, 41, 1, 1147, 1, 44, 2, 20, 24, 2, 47, 48, 1, 50, 1, 52, 3, 32,
+    34, 39, 1, 69, 1, 34, 1, 77, 1, 79, 3, 130, 130, 130, 1, 1159, 4, 32,
     132, 34, 133, 1, 134, 3, 150, 143, 151, 1, 154, 3, 165, 165, 165, 3,
-    166, 166, 166, 2, 1168, 1169, 6, 31, 34, 168, 169, 37, 39, 1, 170, 1,
-    1168, 1, 207, 3, 30, 30, 30, 1, 1175, 3, 32, 33, 34, 1, 226, 1, 227,
+    166, 166, 166, 2, 1165, 1166, 6, 31, 34, 168, 169, 37, 39, 1, 170, 1,
+    1165, 1, 207, 3, 30, 30, 30, 1, 1172, 3, 32, 33, 34, 1, 226, 1, 227,
     1, 238, 1, 244, 1, 246, 1, 277, 3, 279, 279, 279, 3, 280, 280, 280, 3,
-    281, 281, 281, 4, 1175, 1184, 1185, 1186, 1, 259, 2, 261, 260, 1, 251,
+    281, 281, 281, 4, 1172, 1181, 1182, 1183, 1, 259, 2, 261, 260, 1, 251,
     1, 286, 1, 39, 1, 291, 1, 38, 3, 143, 302, 303, 3, 322, 323, 323, 1,
-    1196, 1, 325, 4, 32, 34, 36, 39, 1, 327, 1, 328, 1, 329, 2, 331, 319,
+    1193, 1, 325, 4, 32, 34, 36, 39, 1, 327, 1, 328, 1, 329, 2, 331, 319,
     1, 351, 3, 32, 34, 36, 3, 327, 360, 169, 1, 353, 1, 357, 5, 358, 363,
     359, 364, 365, 2, 367, 352, 3, 369, 370, 371, 1, 373, 1, 382, 4, 384,
     385, 386, 387, 1, 389, 1, 391, 2, 395, 93, 2, 398, 399, 1, 169, 1,
     414, 1, 416, 2, 418, 419, 1, 420, 1, 422, 1, 424, 1, 434, 3, 504, 504,
-    504, 1, 1227, 1, 465, 1, 507, 1, 470, 1, 444, 6, 31, 32, 34, 509, 36,
+    504, 1, 1224, 1, 465, 1, 507, 1, 470, 1, 444, 6, 31, 32, 34, 509, 36,
     37, 2, 327, 169, 3, 510, 396, 396, 3, 511, 396, 396, 3, 512, 396, 396,
-    3, 330, 330, 330, 3, 513, 513, 513, 5, 1235, 1236, 1237, 1238, 1239,
+    3, 330, 330, 330, 3, 513, 513, 513, 5, 1232, 1233, 1234, 1235, 1236,
     1, 469, 1, 514, 1, 331, 1, 480, 1, 492, 1, 517, 1, 487, 2, 453, 458,
     1, 519, 1, 521, 1, 523, 1, 525, 1, 526, 1, 527, 1, 576, 1, 32, 1, 398,
     3, 517, 579, 580, 2, 443, 441, 4, 32, 36, 37, 39, 1, 590, 1, 592, 3,
     593, 594, 595, 1, 599, 2, 601, 382, 1, 602, 2, 604, 527, 1, 407, 4,
     606, 611, 607, 605, 1, 606, 9, 31, 32, 132, 34, 615, 36, 37, 39, 616,
-    3, 327, 337, 338, 3, 612, 612, 612, 2, 1239, 1273, 2, 592, 134, 1,
+    3, 327, 337, 338, 3, 612, 612, 612, 2, 1236, 1270, 2, 592, 134, 1,
     618, 1, 619, 2, 614, 621, 1, 642, 3, 31, 32, 34, 1, 650, 1, 176, 2,
-    205, 44, 1, 656, 2, 680, 207, 2, 683, 337, 3, 684, 41, 41, 1, 1287, 3,
-    284, 284, 284, 2, 1175, 1289, 1, 705, 2, 706, 34, 2, 1150, 1287, 1,
+    205, 44, 1, 656, 2, 680, 207, 2, 683, 337, 3, 684, 41, 41, 1, 1284, 3,
+    284, 284, 284, 2, 1172, 1286, 1, 705, 2, 706, 34, 2, 1147, 1284, 1,
     48, 1, 696, 1, 709, 1, 720, 2, 726, 727, 5, 732, 151, 733, 734, 735,
-    3, 740, 740, 740, 3, 741, 741, 741, 3, 1175, 1300, 1301, 2, 728, 725,
+    3, 740, 740, 740, 3, 741, 741, 741, 3, 1172, 1297, 1298, 2, 728, 725,
     1, 744, 1, 731, 5, 32, 34, 761, 36, 39, 3, 327, 337, 360, 1, 762, 2,
-    34, 615, 3, 283, 283, 283, 1, 1310, 1, 785, 6, 32, 34, 761, 36, 38,
-    39, 6, 786, 360, 787, 338, 169, 788, 1, 790, 3, 807, 93, 93, 1, 1316,
-    1, 36, 1, 812, 1, 733, 3, 255, 255, 829, 2, 1301, 1321, 1, 831, 1,
-    833, 3, 34, 36, 39, 2, 1168, 1301, 3, 32, 327, 34, 1, 841, 1, 370, 1,
-    842, 1, 844, 1, 868, 1, 237, 2, 705, 867, 1, 85, 1, 879, 1, 255, 7,
-    31, 32, 706, 904, 34, 36, 39, 2, 327, 337, 1, 1273, 1, 691, 1, 905, 1,
-    897, 2, 929, 34, 3, 524, 930, 930, 1, 1345, 1, 932, 1, 933, 3, 460,
-    997, 556, 1, 253, 1, 1026, 10, 32, 706, 34, 168, 615, 169, 1027, 37,
-    38, 39, 3, 1028, 1028, 1028, 1, 1353, 1, 552, 3, 932, 592, 134, 1,
-    1031, 1, 987, 1, 989, 2, 370, 371, 1, 1000, 1, 68, 1, 75, 1, 193, 4,
-    20, 24, 995, 609, 1, 243, 1, 996, 2, 50, 998, 1, 1033, 2, 1023, 973,
-    3, 1035, 984, 985, 1, 1037, 3, 1039, 978, 611, 2, 1068, 1069, 1, 1071,
-    1, 1073, 3, 78, 78, 78, 2, 1150, 1377, 1, 1075, 2, 204, 44, 1, 1076,
-    2, 1084, 1085, 1, 1084
+    34, 615, 3, 283, 283, 283, 1, 1307, 1, 785, 6, 32, 34, 761, 36, 38,
+    39, 6, 786, 360, 787, 338, 169, 788, 1, 790, 3, 807, 93, 93, 1, 1313,
+    1, 36, 1, 812, 1, 733, 3, 255, 255, 829, 2, 1298, 1318, 3, 34, 36, 39,
+    2, 1165, 1298, 3, 32, 327, 34, 1, 838, 1, 370, 1, 839, 1, 841, 1, 865,
+    1, 237, 2, 705, 864, 1, 85, 1, 876, 1, 255, 7, 31, 32, 706, 901, 34,
+    36, 39, 2, 327, 337, 1, 1270, 1, 691, 1, 902, 1, 894, 2, 926, 34, 3,
+    524, 927, 927, 1, 1340, 1, 929, 1, 930, 3, 460, 994, 556, 1, 253, 1,
+    1023, 10, 32, 706, 34, 168, 615, 169, 1024, 37, 38, 39, 3, 1025, 1025,
+    1025, 1, 1348, 1, 552, 3, 929, 592, 134, 1, 1028, 1, 984, 1, 986, 2,
+    370, 371, 1, 997, 1, 68, 1, 75, 1, 193, 4, 20, 24, 992, 609, 1, 243,
+    1, 993, 2, 50, 995, 1, 1030, 2, 1020, 970, 3, 1032, 981, 982, 1, 1034,
+    3, 1036, 975, 611, 2, 1065, 1066, 1, 1068, 1, 1070, 3, 78, 78, 78, 2,
+    1147, 1372, 1, 1072, 2, 204, 44, 1, 1073, 2, 1081, 1082, 1, 1081
 };
 const int CPyLit_FrozenSet[] = {1, 2, 815, 816};
 CPyModule *CPyModule_dank_mids____batch__internal = NULL;
@@ -115340,7 +115308,6 @@ CPyModule *CPyModule_dank_mids___helpers___method;
 PyObject *CPyStatic_method___globals;
 PyObject *CPyStatic_lock___globals;
 CPyModule *CPyModule_time;
-CPyModule *CPyModule__thread;
 CPyModule *CPyModule_dank_mids___middleware__internal = NULL;
 CPyModule *CPyModule_dank_mids___middleware;
 PyObject *CPyStatic_middleware___globals;
