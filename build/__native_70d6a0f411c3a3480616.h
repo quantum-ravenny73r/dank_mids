@@ -1,5 +1,5 @@
-#ifndef MYPYC_NATIVE_52f83421bfd09ca3d5a6_H
-#define MYPYC_NATIVE_52f83421bfd09ca3d5a6_H
+#ifndef MYPYC_NATIVE_70d6a0f411c3a3480616_H
+#define MYPYC_NATIVE_70d6a0f411c3a3480616_H
 #include <Python.h>
 #include <CPy.h>
 #ifndef MYPYC_DECLARED_tuple_T3CIO
@@ -1010,6 +1010,16 @@ typedef struct {
     CPyTagged __count;
     PyObject *__name;
 } dank_mids___lock___AlertingRLockObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    PyObject *___mypyc_generator_attribute__make_request;
+    PyObject *___mypyc_generator_attribute__web3;
+    int32_t ___mypyc_next_label__;
+    tuple_T2OO ___mypyc_generator_attribute__controller_key;
+    PyObject *___mypyc_generator_attribute__controller;
+} dank_mids___middleware___dank_middleware_genObject;
 
 typedef struct {
     PyObject_HEAD

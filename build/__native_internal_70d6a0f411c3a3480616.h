@@ -1,12 +1,12 @@
-#ifndef MYPYC_LIBRT_INTERNAL_52f83421bfd09ca3d5a6_H
-#define MYPYC_LIBRT_INTERNAL_52f83421bfd09ca3d5a6_H
+#ifndef MYPYC_LIBRT_INTERNAL_70d6a0f411c3a3480616_H
+#define MYPYC_LIBRT_INTERNAL_70d6a0f411c3a3480616_H
 #include <Python.h>
 #include <CPy.h>
-#include "__native_52f83421bfd09ca3d5a6.h"
+#include "__native_70d6a0f411c3a3480616.h"
 
 int CPyGlobalsInit(void);
 
-extern PyObject *CPyStatics[1375];
+extern PyObject *CPyStatics[1384];
 extern const char * const CPyLit_Str[];
 extern const char * const CPyLit_Bytes[];
 extern const char * const CPyLit_Int[];
@@ -182,6 +182,12 @@ extern PyObject *CPyStatic_method___globals;
 extern PyObject *CPyStatic_lock___globals;
 extern CPyModule *CPyModule_time;
 extern CPyModule *CPyModule__thread;
+extern CPyModule *CPyModule_dank_mids___middleware__internal;
+extern CPyModule *CPyModule_dank_mids___middleware;
+extern PyObject *CPyStatic_middleware___globals;
+extern CPyModule *CPyModule_web3;
+extern CPyModule *CPyModule_dank_mids___controller__internal;
+extern CPyModule *CPyModule_dank_mids___controller;
 extern CPyModule *CPyModule_dank_mids___stats__internal;
 extern CPyModule *CPyModule_dank_mids___stats;
 extern PyObject *CPyStatic_stats___globals;
@@ -189,13 +195,10 @@ extern CPyModule *CPyModule_concurrent___futures;
 extern CPyModule *CPyModule_copy;
 extern CPyModule *CPyModule_typed_envs___registry;
 extern PyObject *CPyStatic_constants___globals;
-extern CPyModule *CPyModule_dank_mids___controller__internal;
-extern CPyModule *CPyModule_dank_mids___controller;
 extern PyObject *CPyStatic_controller___globals;
 extern CPyModule *CPyModule_eth_retry;
 extern CPyModule *CPyModule_cchecksum;
 extern CPyModule *CPyModule_multicall___multicall;
-extern CPyModule *CPyModule_web3;
 extern CPyModule *CPyModule_dank_mids___exceptions;
 extern CPyModule *CPyModule_dank_mids___helpers____multicall;
 extern CPyModule *CPyModule_dank_mids___ENVIRONMENT_VARIABLES__internal;
@@ -1228,6 +1231,28 @@ extern PyObject *CPyPy_lock___AlertingRLock____release_save(PyObject *self, PyOb
 extern char CPyDef_lock___AlertingRLock____is_owned(PyObject *cpy_r_self);
 extern PyObject *CPyPy_lock___AlertingRLock____is_owned(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern char CPyDef_lock_____top_level__(void);
+extern PyObject *CPyStatic_middleware___logger;
+extern PyObject *CPyStatic_middleware____controllers;
+extern PyObject *CPyStatic_middleware____current_thread;
+extern PyTypeObject *CPyType_middleware___dank_middleware_gen;
+extern PyObject *CPyDef_middleware___dank_middleware_gen(void);
+extern CPyThreadLocal dank_mids___middleware___dank_middleware_genObject *middleware___dank_middleware_gen_free_instance;
+extern PyObject *CPyDef_middleware___dank_middleware_gen_____mypyc_generator_helper__(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_type, PyObject *cpy_r_value, PyObject *cpy_r_traceback, PyObject *cpy_r_arg, PyObject **cpy_r_stop_iter_ptr);
+extern PyObject *CPyDef_middleware___dank_middleware_gen_____next__(PyObject *cpy_r___mypyc_self__);
+extern PyObject *CPyPy_middleware___dank_middleware_gen_____next__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_middleware___dank_middleware_gen___send(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_arg);
+extern PyObject *CPyPy_middleware___dank_middleware_gen___send(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_middleware___dank_middleware_gen_____iter__(PyObject *cpy_r___mypyc_self__);
+extern PyObject *CPyPy_middleware___dank_middleware_gen_____iter__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_middleware___dank_middleware_gen___throw(PyObject *cpy_r___mypyc_self__, PyObject *cpy_r_type, PyObject *cpy_r_value, PyObject *cpy_r_traceback);
+extern PyObject *CPyPy_middleware___dank_middleware_gen___throw(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_middleware___dank_middleware_gen___close(PyObject *cpy_r___mypyc_self__);
+extern PyObject *CPyPy_middleware___dank_middleware_gen___close(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_middleware___dank_middleware_gen_____await__(PyObject *cpy_r___mypyc_self__);
+extern PyObject *CPyPy_middleware___dank_middleware_gen_____await__(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern PyObject *CPyDef_middleware___dank_middleware(PyObject *cpy_r_make_request, PyObject *cpy_r_web3);
+extern PyObject *CPyPy_middleware___dank_middleware(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
+extern char CPyDef_middleware_____top_level__(void);
 extern PyObject *CPyStatic_stats____ENVS;
 extern PyObject *CPyStatic_stats___yield_to_loop;
 extern PyObject *CPyStatic_stats____SentryExporter___metrics;
