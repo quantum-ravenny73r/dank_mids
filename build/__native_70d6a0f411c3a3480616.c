@@ -77943,7 +77943,7 @@ CPyL4: ;
         cpy_r_r5 = NULL;
     }
     if (cpy_r_r5 != NULL) goto __LL314;
-    CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "make_hashable", 24, CPyStatic_hashing___globals, "union[list, tuple]", cpy_r_obj);
+    CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "make_hashable", 23, CPyStatic_hashing___globals, "union[list, tuple]", cpy_r_obj);
     goto CPyL26;
 __LL314: ;
     cpy_r_r6 = CPyModule_builtins;
@@ -77982,7 +77982,7 @@ CPyL10: ;
     if (likely(PyDict_Check(cpy_r_obj)))
         cpy_r_r15 = cpy_r_obj;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "make_hashable", 26, CPyStatic_hashing___globals, "dict", cpy_r_obj);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "make_hashable", 25, CPyStatic_hashing___globals, "dict", cpy_r_obj);
         goto CPyL28;
     }
     cpy_r_r16 = 0;
@@ -78005,7 +78005,7 @@ CPyL14: ;
     if (likely(PyDict_Check(cpy_r_obj)))
         cpy_r_r23 = cpy_r_obj;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "make_hashable", 26, CPyStatic_hashing___globals, "dict", cpy_r_obj);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "make_hashable", 25, CPyStatic_hashing___globals, "dict", cpy_r_obj);
         goto CPyL31;
     }
     cpy_r_r24 = CPyDict_GetItem(cpy_r_r23, cpy_r_r22);
@@ -78052,7 +78052,7 @@ CPyL20: ;
     if (likely(Py_TYPE(cpy_r_r33) == CPyType_hashing___AttributeDict))
         cpy_r_r34 = cpy_r_r33;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "make_hashable", 26, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r33);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "make_hashable", 25, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r33);
         goto CPyL25;
     }
     return cpy_r_r34;
@@ -78200,7 +78200,7 @@ CPyL3: ;
     if (likely(PyDict_Check(cpy_r_r10)))
         cpy_r_r11 = cpy_r_r10;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__init__", 40, CPyStatic_hashing___globals, "dict", cpy_r_r10);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__init__", 39, CPyStatic_hashing___globals, "dict", cpy_r_r10);
         goto CPyL11;
     }
     cpy_r_r12 = CPyDict_Update(cpy_r_r0, cpy_r_r11);
@@ -78358,7 +78358,7 @@ CPyTagged CPyDef_hashing_____hash___3_AttributeDict_obj_____call__(PyObject *cpy
         cpy_r_r2 = NULL;
     }
     if (cpy_r_r2 != NULL) goto __LL315;
-    CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__hash__", 45, CPyStatic_hashing___globals, "int or None", cpy_r_r1);
+    CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__hash__", 44, CPyStatic_hashing___globals, "int or None", cpy_r_r1);
     goto CPyL12;
 __LL315: ;
     cpy_r_retval = cpy_r_r2;
@@ -78552,7 +78552,7 @@ char CPyDef_hashing_____eq___3_AttributeDict_obj_____call__(PyObject *cpy_r___my
     if (likely(Py_TYPE(cpy_r_other) == CPyType_hashing___AttributeDict))
         cpy_r_r5 = cpy_r_other;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__eq__", 53, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_other);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__eq__", 52, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_other);
         goto CPyL19;
     }
     cpy_r_r6 = CPyObject_Hash(cpy_r_r5);
@@ -78600,7 +78600,7 @@ CPyL8: ;
     if (likely(PyDict_Check(cpy_r_r19)))
         cpy_r_r20 = cpy_r_r19;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__eq__", 55, CPyStatic_hashing___globals, "dict", cpy_r_r19);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__eq__", 54, CPyStatic_hashing___globals, "dict", cpy_r_r19);
         goto CPyL18;
     }
     cpy_r_r21 = CPyDict_FromAny(cpy_r_other);
@@ -79010,7 +79010,7 @@ PyObject *CPyDef_hashing_____getitem___3_AttributeDict_obj_____call__(PyObject *
     if (likely(PyDict_Check(cpy_r_r1)))
         cpy_r_r2 = cpy_r_r1;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__getitem__", 69, CPyStatic_hashing___globals, "dict", cpy_r_r1);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__getitem__", 68, CPyStatic_hashing___globals, "dict", cpy_r_r1);
         goto CPyL4;
     }
     cpy_r_r3 = CPyDict_GetItem(cpy_r_r2, cpy_r_key);
@@ -79103,7 +79103,7 @@ PyObject *CPyDef_hashing_____iter___3_AttributeDict_obj_____call__(PyObject *cpy
     if (likely(PyDict_Check(cpy_r_r1)))
         cpy_r_r2 = cpy_r_r1;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__iter__", 72, CPyStatic_hashing___globals, "dict", cpy_r_r1);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__iter__", 71, CPyStatic_hashing___globals, "dict", cpy_r_r1);
         goto CPyL4;
     }
     cpy_r_r3 = PyObject_GetIter(cpy_r_r2);
@@ -79195,7 +79195,7 @@ CPyTagged CPyDef_hashing_____len___3_AttributeDict_obj_____call__(PyObject *cpy_
     if (likely(PyDict_Check(cpy_r_r1)))
         cpy_r_r2 = cpy_r_r1;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__len__", 75, CPyStatic_hashing___globals, "dict", cpy_r_r1);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__len__", 74, CPyStatic_hashing___globals, "dict", cpy_r_r1);
         goto CPyL3;
     }
     cpy_r_r3 = PyDict_Size(cpy_r_r2);
@@ -79314,7 +79314,7 @@ PyObject *CPyDef_hashing_____repr___3_AttributeDict_obj_____call__(PyObject *cpy
     if (likely(PyUnicode_Check(cpy_r_r3)))
         cpy_r_r4 = cpy_r_r3;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__repr__", 78, CPyStatic_hashing___globals, "str", cpy_r_r3);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__repr__", 77, CPyStatic_hashing___globals, "str", cpy_r_r3);
         goto CPyL11;
     }
     cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '' */
@@ -79330,7 +79330,7 @@ PyObject *CPyDef_hashing_____repr___3_AttributeDict_obj_____call__(PyObject *cpy
     if (likely(PyUnicode_Check(cpy_r_r9)))
         cpy_r_r10 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__repr__", 78, CPyStatic_hashing___globals, "str", cpy_r_r9);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__repr__", 77, CPyStatic_hashing___globals, "str", cpy_r_r9);
         goto CPyL11;
     }
     cpy_r_r11 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '(' */
@@ -79344,7 +79344,7 @@ PyObject *CPyDef_hashing_____repr___3_AttributeDict_obj_____call__(PyObject *cpy
     if (likely(PyDict_Check(cpy_r_r14)))
         cpy_r_r15 = cpy_r_r14;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__repr__", 78, CPyStatic_hashing___globals, "dict", cpy_r_r14);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__repr__", 77, CPyStatic_hashing___globals, "dict", cpy_r_r14);
         goto CPyL13;
     }
     cpy_r_r16 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '' */
@@ -79360,7 +79360,7 @@ PyObject *CPyDef_hashing_____repr___3_AttributeDict_obj_____call__(PyObject *cpy
     if (likely(PyUnicode_Check(cpy_r_r20)))
         cpy_r_r21 = cpy_r_r20;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__repr__", 78, CPyStatic_hashing___globals, "str", cpy_r_r20);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "__repr__", 77, CPyStatic_hashing___globals, "str", cpy_r_r20);
         goto CPyL13;
     }
     cpy_r_r22 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ')' */
@@ -79501,7 +79501,7 @@ char CPyDef_hashing____repr_pretty__AttributeDict_obj_____call__(PyObject *cpy_r
     if (likely(PyUnicode_Check(cpy_r_r1)))
         cpy_r_r2 = cpy_r_r1;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_repr_pretty_", 85, CPyStatic_hashing___globals, "str", cpy_r_r1);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_repr_pretty_", 84, CPyStatic_hashing___globals, "str", cpy_r_r1);
         goto CPyL12;
     }
     cpy_r_r3 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '(' */
@@ -79543,7 +79543,7 @@ CPyL6: ;
     if (likely(PyDict_Check(cpy_r_r15)))
         cpy_r_r16 = cpy_r_r15;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_repr_pretty_", 89, CPyStatic_hashing___globals, "dict", cpy_r_r15);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_repr_pretty_", 88, CPyStatic_hashing___globals, "dict", cpy_r_r15);
         goto CPyL12;
     }
     cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'pretty' */
@@ -79764,7 +79764,7 @@ PyObject *CPyDef_hashing___recursive_AttributeDict_obj_____call__(PyObject *cpy_
     if (likely(PyTuple_Check(cpy_r_value)))
         cpy_r_r1 = cpy_r_value;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "recursive", 99, CPyStatic_hashing___globals, "tuple", cpy_r_value);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "recursive", 98, CPyStatic_hashing___globals, "tuple", cpy_r_value);
         goto CPyL54;
     }
     cpy_r_r2 = (CPyPtr)&((PyVarObject *)cpy_r_r1)->ob_size;
@@ -79802,7 +79802,7 @@ CPyL9: ;
     if (likely(PyList_Check(cpy_r_value)))
         cpy_r_r15 = cpy_r_value;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "recursive", 101, CPyStatic_hashing___globals, "list", cpy_r_value);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "recursive", 100, CPyStatic_hashing___globals, "list", cpy_r_value);
         goto CPyL54;
     }
     cpy_r_r16 = (CPyPtr)&((PyVarObject *)cpy_r_r15)->ob_size;
@@ -79952,7 +79952,7 @@ CPyL28: ;
     if (likely(Py_TYPE(cpy_r_r61) == CPyType_hashing___AttributeDict))
         cpy_r_r62 = cpy_r_r61;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "recursive", 103, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r61);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "recursive", 102, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r61);
         goto CPyL54;
     }
     return cpy_r_r62;
@@ -79968,7 +79968,7 @@ CPyL32: ;
     if (likely(PySet_Check(cpy_r_value)))
         cpy_r_r65 = cpy_r_value;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "recursive", 105, CPyStatic_hashing___globals, "set", cpy_r_value);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "recursive", 104, CPyStatic_hashing___globals, "set", cpy_r_value);
         goto CPyL65;
     }
     cpy_r_r66 = PyObject_GetIter(cpy_r_r65);
@@ -80211,7 +80211,7 @@ PyObject *CPyDef_hashing___keys_AttributeDict_obj_____call__(PyObject *cpy_r___m
     if (likely(PyDict_Check(cpy_r_r1)))
         cpy_r_r2 = cpy_r_r1;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "keys", 111, CPyStatic_hashing___globals, "dict", cpy_r_r1);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "keys", 110, CPyStatic_hashing___globals, "dict", cpy_r_r1);
         goto CPyL4;
     }
     cpy_r_r3 = CPyDict_KeysView(cpy_r_r2);
@@ -80302,7 +80302,7 @@ PyObject *CPyDef_hashing___values_AttributeDict_obj_____call__(PyObject *cpy_r__
     if (likely(PyDict_Check(cpy_r_r1)))
         cpy_r_r2 = cpy_r_r1;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "values", 114, CPyStatic_hashing___globals, "dict", cpy_r_r1);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "values", 113, CPyStatic_hashing___globals, "dict", cpy_r_r1);
         goto CPyL4;
     }
     cpy_r_r3 = CPyDict_ValuesView(cpy_r_r2);
@@ -80393,7 +80393,7 @@ PyObject *CPyDef_hashing___items_AttributeDict_obj_____call__(PyObject *cpy_r___
     if (likely(PyDict_Check(cpy_r_r1)))
         cpy_r_r2 = cpy_r_r1;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "items", 117, CPyStatic_hashing___globals, "dict", cpy_r_r1);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "items", 116, CPyStatic_hashing___globals, "dict", cpy_r_r1);
         goto CPyL4;
     }
     cpy_r_r3 = CPyDict_ItemsView(cpy_r_r2);
@@ -80529,7 +80529,7 @@ PyObject *CPyDef_hashing___tupleize_lists_nested(PyObject *cpy_r_d) {
     if (likely(Py_TYPE(cpy_r_d) == CPyType_hashing___AttributeDict))
         cpy_r_r5 = cpy_r_d;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 132, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_d);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 131, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_d);
         goto CPyL50;
     }
     cpy_r_r6 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'items' */
@@ -80607,7 +80607,7 @@ __LL323: ;
     if (likely(PyList_Check(cpy_r_r20)))
         cpy_r_r22 = cpy_r_r20;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 134, CPyStatic_hashing___globals, "list", cpy_r_r20);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 133, CPyStatic_hashing___globals, "list", cpy_r_r20);
         goto CPyL55;
     }
     cpy_r_r23 = CPyDef_hashing____list_to_tuple(cpy_r_r22);
@@ -80624,7 +80624,7 @@ CPyL14: ;
     if (likely(PyTuple_Check(cpy_r_r20)))
         cpy_r_r25 = cpy_r_r20;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 136, CPyStatic_hashing___globals, "tuple", cpy_r_r20);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 135, CPyStatic_hashing___globals, "tuple", cpy_r_r20);
         goto CPyL55;
     }
     cpy_r_r26 = CPyDef_hashing____tuple_to_tuple(cpy_r_r25);
@@ -80644,7 +80644,7 @@ CPyL18: ;
     if (likely(Py_TYPE(cpy_r_r20) == CPyType_hashing___AttributeDict))
         cpy_r_r31 = cpy_r_r20;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 138, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r20);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 137, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r20);
         goto CPyL55;
     }
     cpy_r_r32 = CPyDef_hashing____tupleize_attrdict_lists_nested(cpy_r_r31);
@@ -80661,7 +80661,7 @@ CPyL22: ;
     if (likely(PyDict_Check(cpy_r_r20)))
         cpy_r_r34 = cpy_r_r20;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 140, CPyStatic_hashing___globals, "dict", cpy_r_r20);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 139, CPyStatic_hashing___globals, "dict", cpy_r_r20);
         goto CPyL55;
     }
     cpy_r_r35 = CPyDef_hashing____tupleize_dict_lists_nested(cpy_r_r34);
@@ -80822,7 +80822,7 @@ CPyL45: ;
     if (likely(Py_TYPE(cpy_r_r85) == CPyType_hashing___AttributeDict))
         cpy_r_r86 = cpy_r_r85;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 150, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r85);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "tupleize_lists_nested", 149, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r85);
         goto CPyL49;
     }
     return cpy_r_r86;
@@ -81013,7 +81013,7 @@ CPyL2: ;
     if (likely(PyList_Check(cpy_r_r8)))
         cpy_r_r10 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 162, CPyStatic_hashing___globals, "list", cpy_r_r8);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 161, CPyStatic_hashing___globals, "list", cpy_r_r8);
         goto CPyL46;
     }
     cpy_r_r11 = CPyDef_hashing____list_to_tuple(cpy_r_r10);
@@ -81030,7 +81030,7 @@ CPyL7: ;
     if (likely(PyTuple_Check(cpy_r_r8)))
         cpy_r_r13 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 164, CPyStatic_hashing___globals, "tuple", cpy_r_r8);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 163, CPyStatic_hashing___globals, "tuple", cpy_r_r8);
         goto CPyL46;
     }
     cpy_r_r14 = CPyDef_hashing____tuple_to_tuple(cpy_r_r13);
@@ -81050,7 +81050,7 @@ CPyL11: ;
     if (likely(Py_TYPE(cpy_r_r8) == CPyType_hashing___AttributeDict))
         cpy_r_r19 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 166, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r8);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 165, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r8);
         goto CPyL46;
     }
     cpy_r_r20 = CPyDef_hashing____tupleize_attrdict_lists_nested(cpy_r_r19);
@@ -81067,7 +81067,7 @@ CPyL15: ;
     if (likely(PyDict_Check(cpy_r_r8)))
         cpy_r_r22 = cpy_r_r8;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 168, CPyStatic_hashing___globals, "dict", cpy_r_r8);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 167, CPyStatic_hashing___globals, "dict", cpy_r_r8);
         goto CPyL46;
     }
     cpy_r_r23 = CPyDef_hashing____tupleize_dict_lists_nested(cpy_r_r22);
@@ -81233,7 +81233,7 @@ CPyL39: ;
     if (likely(Py_TYPE(cpy_r_r74) == CPyType_hashing___AttributeDict))
         cpy_r_r75 = cpy_r_r74;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 178, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r74);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_dict_lists_nested", 177, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r74);
         goto CPyL43;
     }
     return cpy_r_r75;
@@ -81446,7 +81446,7 @@ __LL330: ;
     if (likely(PyList_Check(cpy_r_r9)))
         cpy_r_r11 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 187, CPyStatic_hashing___globals, "list", cpy_r_r9);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 186, CPyStatic_hashing___globals, "list", cpy_r_r9);
         goto CPyL48;
     }
     cpy_r_r12 = CPyDef_hashing____list_to_tuple(cpy_r_r11);
@@ -81463,7 +81463,7 @@ CPyL9: ;
     if (likely(PyTuple_Check(cpy_r_r9)))
         cpy_r_r14 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 189, CPyStatic_hashing___globals, "tuple", cpy_r_r9);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 188, CPyStatic_hashing___globals, "tuple", cpy_r_r9);
         goto CPyL48;
     }
     cpy_r_r15 = CPyDef_hashing____tuple_to_tuple(cpy_r_r14);
@@ -81483,7 +81483,7 @@ CPyL13: ;
     if (likely(Py_TYPE(cpy_r_r9) == CPyType_hashing___AttributeDict))
         cpy_r_r20 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 191, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r9);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 190, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r9);
         goto CPyL48;
     }
     cpy_r_r21 = CPyDef_hashing____tupleize_attrdict_lists_nested(cpy_r_r20);
@@ -81500,7 +81500,7 @@ CPyL17: ;
     if (likely(PyDict_Check(cpy_r_r9)))
         cpy_r_r23 = cpy_r_r9;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 193, CPyStatic_hashing___globals, "dict", cpy_r_r9);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 192, CPyStatic_hashing___globals, "dict", cpy_r_r9);
         goto CPyL48;
     }
     cpy_r_r24 = CPyDef_hashing____tupleize_dict_lists_nested(cpy_r_r23);
@@ -81661,7 +81661,7 @@ CPyL40: ;
     if (likely(Py_TYPE(cpy_r_r74) == CPyType_hashing___AttributeDict))
         cpy_r_r75 = cpy_r_r74;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 203, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r74);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tupleize_attrdict_lists_nested", 202, CPyStatic_hashing___globals, "dank_mids.helpers.hashing.AttributeDict", cpy_r_r74);
         goto CPyL44;
     }
     return cpy_r_r75;
@@ -81782,7 +81782,7 @@ CPyL2: ;
     if (likely(PyList_Check(cpy_r_r11)))
         cpy_r_r13 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_list_to_tuple", 211, CPyStatic_hashing___globals, "list", cpy_r_r11);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_list_to_tuple", 210, CPyStatic_hashing___globals, "list", cpy_r_r11);
         goto CPyL17;
     }
     cpy_r_r14 = CPyDef_hashing____list_to_tuple(cpy_r_r13);
@@ -81799,7 +81799,7 @@ CPyL7: ;
     if (likely(PyTuple_Check(cpy_r_r11)))
         cpy_r_r17 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_list_to_tuple", 213, CPyStatic_hashing___globals, "tuple", cpy_r_r11);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_list_to_tuple", 212, CPyStatic_hashing___globals, "tuple", cpy_r_r11);
         goto CPyL17;
     }
     cpy_r_r18 = CPyDef_hashing____tuple_to_tuple(cpy_r_r17);
@@ -81884,7 +81884,7 @@ CPyL2: ;
     if (likely(PyList_Check(cpy_r_r5)))
         cpy_r_r7 = cpy_r_r5;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tuple_to_tuple", 224, CPyStatic_hashing___globals, "list", cpy_r_r5);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tuple_to_tuple", 223, CPyStatic_hashing___globals, "list", cpy_r_r5);
         goto CPyL17;
     }
     cpy_r_r8 = CPyDef_hashing____list_to_tuple(cpy_r_r7);
@@ -81901,7 +81901,7 @@ CPyL7: ;
     if (likely(PyTuple_Check(cpy_r_r5)))
         cpy_r_r11 = cpy_r_r5;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tuple_to_tuple", 226, CPyStatic_hashing___globals, "tuple", cpy_r_r5);
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "_tuple_to_tuple", 225, CPyStatic_hashing___globals, "tuple", cpy_r_r5);
         goto CPyL17;
     }
     cpy_r_r12 = CPyDef_hashing____tuple_to_tuple(cpy_r_r11);
@@ -81958,14 +81958,16 @@ char CPyDef_hashing_____top_level__(void) {
     char cpy_r_r2;
     PyObject *cpy_r_r3;
     PyObject *cpy_r_r4;
-    PyObject **cpy_r_r5;
-    void *cpy_r_r7;
-    void *cpy_r_r9;
+    PyObject *cpy_r_r5;
+    PyObject *cpy_r_r6;
+    PyObject *cpy_r_r7;
+    PyObject *cpy_r_r8;
+    PyObject *cpy_r_r9;
     PyObject *cpy_r_r10;
     PyObject *cpy_r_r11;
     PyObject *cpy_r_r12;
     PyObject *cpy_r_r13;
-    char cpy_r_r14;
+    PyObject *cpy_r_r14;
     PyObject *cpy_r_r15;
     PyObject *cpy_r_r16;
     PyObject *cpy_r_r17;
@@ -81979,122 +81981,120 @@ char CPyDef_hashing_____top_level__(void) {
     PyObject *cpy_r_r25;
     PyObject *cpy_r_r26;
     PyObject *cpy_r_r27;
-    PyObject *cpy_r_r28;
-    PyObject *cpy_r_r29;
+    PyObject **cpy_r_r29;
     PyObject *cpy_r_r30;
     PyObject *cpy_r_r31;
     PyObject *cpy_r_r32;
     PyObject *cpy_r_r33;
-    PyObject *cpy_r_r34;
-    PyObject *cpy_r_r35;
+    int32_t cpy_r_r34;
+    char cpy_r_r35;
     PyObject *cpy_r_r36;
     PyObject *cpy_r_r37;
-    PyObject **cpy_r_r39;
-    PyObject *cpy_r_r40;
-    PyObject *cpy_r_r41;
+    PyObject *cpy_r_r38;
+    PyObject *cpy_r_r39;
+    PyObject **cpy_r_r41;
     PyObject *cpy_r_r42;
     PyObject *cpy_r_r43;
-    int32_t cpy_r_r44;
-    char cpy_r_r45;
-    PyObject *cpy_r_r46;
+    PyObject *cpy_r_r44;
+    int32_t cpy_r_r45;
+    char cpy_r_r46;
     PyObject *cpy_r_r47;
     PyObject *cpy_r_r48;
     PyObject *cpy_r_r49;
-    PyObject **cpy_r_r51;
+    PyObject *cpy_r_r50;
+    char cpy_r_r51;
     PyObject *cpy_r_r52;
     PyObject *cpy_r_r53;
     PyObject *cpy_r_r54;
-    int32_t cpy_r_r55;
-    char cpy_r_r56;
+    PyObject **cpy_r_r56;
     PyObject *cpy_r_r57;
     PyObject *cpy_r_r58;
     PyObject *cpy_r_r59;
     PyObject *cpy_r_r60;
-    char cpy_r_r61;
+    PyObject *cpy_r_r61;
     PyObject *cpy_r_r62;
     PyObject *cpy_r_r63;
-    PyObject *cpy_r_r64;
-    PyObject **cpy_r_r66;
+    int32_t cpy_r_r64;
+    char cpy_r_r65;
+    PyObject *cpy_r_r66;
     PyObject *cpy_r_r67;
-    PyObject *cpy_r_r68;
-    PyObject *cpy_r_r69;
+    int32_t cpy_r_r68;
+    char cpy_r_r69;
     PyObject *cpy_r_r70;
     PyObject *cpy_r_r71;
-    PyObject *cpy_r_r72;
-    PyObject *cpy_r_r73;
-    int32_t cpy_r_r74;
-    char cpy_r_r75;
-    PyObject *cpy_r_r76;
-    PyObject *cpy_r_r77;
-    int32_t cpy_r_r78;
-    char cpy_r_r79;
-    PyObject *cpy_r_r80;
-    PyObject *cpy_r_r81;
-    int32_t cpy_r_r82;
-    char cpy_r_r83;
-    PyObject *cpy_r_r84;
-    PyObject *cpy_r_r85;
-    int32_t cpy_r_r86;
-    char cpy_r_r87;
-    PyObject *cpy_r_r88;
-    PyObject *cpy_r_r89;
-    int32_t cpy_r_r90;
-    char cpy_r_r91;
-    PyObject *cpy_r_r92;
-    PyObject *cpy_r_r93;
-    int32_t cpy_r_r94;
-    char cpy_r_r95;
-    PyObject *cpy_r_r96;
-    PyObject *cpy_r_r97;
-    int32_t cpy_r_r98;
-    char cpy_r_r99;
-    PyObject *cpy_r_r100;
-    PyObject *cpy_r_r101;
-    int32_t cpy_r_r102;
-    char cpy_r_r103;
+    int32_t cpy_r_r72;
+    char cpy_r_r73;
+    PyObject *cpy_r_r74;
+    PyObject *cpy_r_r75;
+    int32_t cpy_r_r76;
+    char cpy_r_r77;
+    PyObject *cpy_r_r78;
+    PyObject *cpy_r_r79;
+    int32_t cpy_r_r80;
+    char cpy_r_r81;
+    PyObject *cpy_r_r82;
+    PyObject *cpy_r_r83;
+    int32_t cpy_r_r84;
+    char cpy_r_r85;
+    PyObject *cpy_r_r86;
+    PyObject *cpy_r_r87;
+    int32_t cpy_r_r88;
+    char cpy_r_r89;
+    PyObject *cpy_r_r90;
+    PyObject *cpy_r_r91;
+    int32_t cpy_r_r92;
+    char cpy_r_r93;
+    PyObject *cpy_r_r94;
+    PyObject *cpy_r_r95;
+    int32_t cpy_r_r96;
+    char cpy_r_r97;
+    PyObject *cpy_r_r98;
+    PyObject *cpy_r_r99;
+    int32_t cpy_r_r100;
+    char cpy_r_r101;
+    PyObject *cpy_r_r102;
+    PyObject *cpy_r_r103;
     PyObject *cpy_r_r104;
     PyObject *cpy_r_r105;
-    int32_t cpy_r_r106;
-    char cpy_r_r107;
+    PyObject **cpy_r_r107;
     PyObject *cpy_r_r108;
     PyObject *cpy_r_r109;
     int32_t cpy_r_r110;
     char cpy_r_r111;
     PyObject *cpy_r_r112;
     PyObject *cpy_r_r113;
-    PyObject *cpy_r_r114;
-    PyObject *cpy_r_r115;
-    PyObject **cpy_r_r117;
-    PyObject *cpy_r_r118;
-    PyObject *cpy_r_r119;
-    int32_t cpy_r_r120;
-    char cpy_r_r121;
-    PyObject *cpy_r_r122;
-    PyObject *cpy_r_r123;
-    int32_t cpy_r_r124;
-    char cpy_r_r125;
-    PyObject *cpy_r_r126;
-    PyObject *cpy_r_r127;
-    int32_t cpy_r_r128;
-    char cpy_r_r129;
-    PyObject *cpy_r_r130;
-    PyObject *cpy_r_r131;
-    int32_t cpy_r_r132;
-    char cpy_r_r133;
-    PyObject *cpy_r_r134;
-    PyObject *cpy_r_r135;
-    int32_t cpy_r_r136;
-    char cpy_r_r137;
+    int32_t cpy_r_r114;
+    char cpy_r_r115;
+    PyObject *cpy_r_r116;
+    PyObject *cpy_r_r117;
+    int32_t cpy_r_r118;
+    char cpy_r_r119;
+    PyObject *cpy_r_r120;
+    PyObject *cpy_r_r121;
+    int32_t cpy_r_r122;
+    char cpy_r_r123;
+    PyObject *cpy_r_r124;
+    PyObject *cpy_r_r125;
+    int32_t cpy_r_r126;
+    char cpy_r_r127;
+    PyObject *cpy_r_r128;
+    PyObject *cpy_r_r129;
+    int32_t cpy_r_r130;
+    char cpy_r_r131;
+    PyObject *cpy_r_r132;
+    PyObject *cpy_r_r133;
+    int32_t cpy_r_r134;
+    char cpy_r_r135;
+    PyObject **cpy_r_r137;
     PyObject *cpy_r_r138;
     PyObject *cpy_r_r139;
-    int32_t cpy_r_r140;
-    char cpy_r_r141;
+    PyObject *cpy_r_r140;
+    PyObject *cpy_r_r141;
     PyObject *cpy_r_r142;
-    PyObject *cpy_r_r143;
-    int32_t cpy_r_r144;
-    char cpy_r_r145;
-    PyObject **cpy_r_r147;
-    PyObject *cpy_r_r148;
+    PyObject **cpy_r_r144;
+    PyObject *cpy_r_r145;
+    PyObject *cpy_r_r146;
+    PyObject **cpy_r_r148;
     PyObject *cpy_r_r149;
     PyObject *cpy_r_r150;
     PyObject *cpy_r_r151;
@@ -82102,45 +82102,37 @@ char CPyDef_hashing_____top_level__(void) {
     PyObject **cpy_r_r154;
     PyObject *cpy_r_r155;
     PyObject *cpy_r_r156;
-    PyObject **cpy_r_r158;
-    PyObject *cpy_r_r159;
+    PyObject *cpy_r_r157;
+    int32_t cpy_r_r158;
+    char cpy_r_r159;
     PyObject *cpy_r_r160;
     PyObject *cpy_r_r161;
     PyObject *cpy_r_r162;
-    PyObject **cpy_r_r164;
+    PyObject *cpy_r_r163;
+    PyObject *cpy_r_r164;
     PyObject *cpy_r_r165;
-    PyObject *cpy_r_r166;
-    PyObject *cpy_r_r167;
-    int32_t cpy_r_r168;
-    char cpy_r_r169;
-    PyObject *cpy_r_r170;
-    PyObject *cpy_r_r171;
-    PyObject *cpy_r_r172;
-    PyObject *cpy_r_r173;
+    PyObject **cpy_r_r167;
+    PyObject *cpy_r_r168;
+    PyObject **cpy_r_r169;
+    void *cpy_r_r171;
+    void *cpy_r_r173;
     PyObject *cpy_r_r174;
     PyObject *cpy_r_r175;
-    PyObject **cpy_r_r177;
-    PyObject *cpy_r_r178;
-    PyObject **cpy_r_r179;
-    void *cpy_r_r181;
-    void *cpy_r_r183;
+    PyObject *cpy_r_r176;
+    PyObject *cpy_r_r177;
+    char cpy_r_r178;
+    PyObject *cpy_r_r179;
+    PyObject *cpy_r_r180;
+    PyObject *cpy_r_r181;
+    PyObject *cpy_r_r182;
+    PyObject *cpy_r_r183;
     PyObject *cpy_r_r184;
     PyObject *cpy_r_r185;
     PyObject *cpy_r_r186;
     PyObject *cpy_r_r187;
-    char cpy_r_r188;
-    PyObject *cpy_r_r189;
-    PyObject *cpy_r_r190;
-    PyObject *cpy_r_r191;
-    PyObject *cpy_r_r192;
-    PyObject *cpy_r_r193;
-    PyObject *cpy_r_r194;
-    PyObject *cpy_r_r195;
-    PyObject *cpy_r_r196;
-    PyObject *cpy_r_r197;
-    int32_t cpy_r_r198;
-    char cpy_r_r199;
-    char cpy_r_r200;
+    int32_t cpy_r_r188;
+    char cpy_r_r189;
+    char cpy_r_r190;
     cpy_r_r0 = CPyModule_builtins;
     cpy_r_r1 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r2 = cpy_r_r0 != cpy_r_r1;
@@ -82149,559 +82141,548 @@ char CPyDef_hashing_____top_level__(void) {
     cpy_r_r4 = PyImport_Import(cpy_r_r3);
     if (unlikely(cpy_r_r4 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", -1, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
     CPyModule_builtins = cpy_r_r4;
     CPy_INCREF(CPyModule_builtins);
     CPy_DECREF(cpy_r_r4);
 CPyL3: ;
-    cpy_r_r5 = (PyObject **)&CPyModule_functools;
-    PyObject **cpy_r_r6[1] = {cpy_r_r5};
-    cpy_r_r7 = (void *)&cpy_r_r6;
-    int64_t cpy_r_r8[1] = {1};
-    cpy_r_r9 = (void *)&cpy_r_r8;
-    cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* (('functools', 'functools', 'functools'),) */
+    cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Hashable',) */
+    cpy_r_r6 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'collections.abc' */
+    cpy_r_r7 = CPyStatic_hashing___globals;
+    cpy_r_r8 = CPyImport_ImportFromMany(cpy_r_r6, cpy_r_r5, cpy_r_r5, cpy_r_r7);
+    if (unlikely(cpy_r_r8 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL71;
+    }
+    CPyModule_collections___abc = cpy_r_r8;
+    CPy_INCREF(CPyModule_collections___abc);
+    CPy_DECREF(cpy_r_r8);
+    cpy_r_r9 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Any', 'Final', 'Generic', 'TypeVar', 'cast', 'final') */
+    cpy_r_r10 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'typing' */
     cpy_r_r11 = CPyStatic_hashing___globals;
-    cpy_r_r12 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids/helpers/hashing.py' */
-    cpy_r_r13 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '<module>' */
-    cpy_r_r14 = CPyImport_ImportMany(cpy_r_r10, cpy_r_r7, cpy_r_r11, cpy_r_r12, cpy_r_r13, cpy_r_r9);
-    if (!cpy_r_r14) goto CPyL72;
-    cpy_r_r15 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Hashable',) */
-    cpy_r_r16 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'collections.abc' */
-    cpy_r_r17 = CPyStatic_hashing___globals;
-    cpy_r_r18 = CPyImport_ImportFromMany(cpy_r_r16, cpy_r_r15, cpy_r_r15, cpy_r_r17);
-    if (unlikely(cpy_r_r18 == NULL)) {
+    cpy_r_r12 = CPyImport_ImportFromMany(cpy_r_r10, cpy_r_r9, cpy_r_r9, cpy_r_r11);
+    if (unlikely(cpy_r_r12 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
-    CPyModule_collections___abc = cpy_r_r18;
-    CPy_INCREF(CPyModule_collections___abc);
-    CPy_DECREF(cpy_r_r18);
-    cpy_r_r19 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Any', 'Final', 'Generic', 'TypeVar', 'cast', 'final') */
-    cpy_r_r20 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'typing' */
-    cpy_r_r21 = CPyStatic_hashing___globals;
-    cpy_r_r22 = CPyImport_ImportFromMany(cpy_r_r20, cpy_r_r19, cpy_r_r19, cpy_r_r21);
-    if (unlikely(cpy_r_r22 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
-    }
-    CPyModule_typing = cpy_r_r22;
+    CPyModule_typing = cpy_r_r12;
     CPy_INCREF(CPyModule_typing);
-    CPy_DECREF(cpy_r_r22);
-    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('ItemsView', 'Iterator', 'KeysView', 'Mapping',
+    CPy_DECREF(cpy_r_r12);
+    cpy_r_r13 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('ItemsView', 'Iterator', 'KeysView', 'Mapping',
                                      'Sequence', 'ValuesView') */
-    cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'collections.abc' */
-    cpy_r_r25 = CPyStatic_hashing___globals;
-    cpy_r_r26 = CPyImport_ImportFromMany(cpy_r_r24, cpy_r_r23, cpy_r_r23, cpy_r_r25);
-    if (unlikely(cpy_r_r26 == NULL)) {
+    cpy_r_r14 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'collections.abc' */
+    cpy_r_r15 = CPyStatic_hashing___globals;
+    cpy_r_r16 = CPyImport_ImportFromMany(cpy_r_r14, cpy_r_r13, cpy_r_r13, cpy_r_r15);
+    if (unlikely(cpy_r_r16 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
-    CPyModule_collections___abc = cpy_r_r26;
+    CPyModule_collections___abc = cpy_r_r16;
     CPy_INCREF(CPyModule_collections___abc);
-    CPy_DECREF(cpy_r_r26);
-    cpy_r_r27 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('mypyc_attr',) */
-    cpy_r_r28 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypy_extensions' */
-    cpy_r_r29 = CPyStatic_hashing___globals;
-    cpy_r_r30 = CPyImport_ImportFromMany(cpy_r_r28, cpy_r_r27, cpy_r_r27, cpy_r_r29);
-    if (unlikely(cpy_r_r30 == NULL)) {
+    CPy_DECREF(cpy_r_r16);
+    cpy_r_r17 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('mypyc_attr',) */
+    cpy_r_r18 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypy_extensions' */
+    cpy_r_r19 = CPyStatic_hashing___globals;
+    cpy_r_r20 = CPyImport_ImportFromMany(cpy_r_r18, cpy_r_r17, cpy_r_r17, cpy_r_r19);
+    if (unlikely(cpy_r_r20 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
-    CPyModule_mypy_extensions = cpy_r_r30;
+    CPyModule_mypy_extensions = cpy_r_r20;
     CPy_INCREF(CPyModule_mypy_extensions);
-    CPy_DECREF(cpy_r_r30);
-    cpy_r_r31 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TKey' */
+    CPy_DECREF(cpy_r_r20);
+    cpy_r_r21 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TKey' */
+    cpy_r_r22 = CPyStatic_hashing___globals;
+    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Hashable' */
+    cpy_r_r24 = CPyDict_GetItem(cpy_r_r22, cpy_r_r23);
+    if (unlikely(cpy_r_r24 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL71;
+    }
+    cpy_r_r25 = CPyStatic_hashing___globals;
+    cpy_r_r26 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TypeVar' */
+    cpy_r_r27 = CPyDict_GetItem(cpy_r_r25, cpy_r_r26);
+    if (unlikely(cpy_r_r27 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL72;
+    }
+    PyObject *cpy_r_r28[2] = {cpy_r_r21, cpy_r_r24};
+    cpy_r_r29 = (PyObject **)&cpy_r_r28;
+    cpy_r_r30 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('bound',) */
+    cpy_r_r31 = PyObject_Vectorcall(cpy_r_r27, cpy_r_r29, 1, cpy_r_r30);
+    CPy_DECREF(cpy_r_r27);
+    if (unlikely(cpy_r_r31 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL72;
+    }
+    CPy_DECREF(cpy_r_r24);
     cpy_r_r32 = CPyStatic_hashing___globals;
-    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Hashable' */
-    cpy_r_r34 = CPyDict_GetItem(cpy_r_r32, cpy_r_r33);
-    if (unlikely(cpy_r_r34 == NULL)) {
+    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TKey' */
+    cpy_r_r34 = CPyDict_SetItem(cpy_r_r32, cpy_r_r33, cpy_r_r31);
+    CPy_DECREF(cpy_r_r31);
+    cpy_r_r35 = cpy_r_r34 >= 0;
+    if (unlikely(!cpy_r_r35)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
-    cpy_r_r35 = CPyStatic_hashing___globals;
-    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TypeVar' */
-    cpy_r_r37 = CPyDict_GetItem(cpy_r_r35, cpy_r_r36);
-    if (unlikely(cpy_r_r37 == NULL)) {
+    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TValue' */
+    cpy_r_r37 = CPyStatic_hashing___globals;
+    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TypeVar' */
+    cpy_r_r39 = CPyDict_GetItem(cpy_r_r37, cpy_r_r38);
+    if (unlikely(cpy_r_r39 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL73;
+        goto CPyL71;
     }
-    PyObject *cpy_r_r38[2] = {cpy_r_r31, cpy_r_r34};
-    cpy_r_r39 = (PyObject **)&cpy_r_r38;
-    cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('bound',) */
-    cpy_r_r41 = PyObject_Vectorcall(cpy_r_r37, cpy_r_r39, 1, cpy_r_r40);
-    CPy_DECREF(cpy_r_r37);
-    if (unlikely(cpy_r_r41 == NULL)) {
+    PyObject *cpy_r_r40[1] = {cpy_r_r36};
+    cpy_r_r41 = (PyObject **)&cpy_r_r40;
+    cpy_r_r42 = PyObject_Vectorcall(cpy_r_r39, cpy_r_r41, 1, 0);
+    CPy_DECREF(cpy_r_r39);
+    if (unlikely(cpy_r_r42 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL73;
+        goto CPyL71;
     }
-    CPy_DECREF(cpy_r_r34);
-    cpy_r_r42 = CPyStatic_hashing___globals;
-    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TKey' */
-    cpy_r_r44 = CPyDict_SetItem(cpy_r_r42, cpy_r_r43, cpy_r_r41);
-    CPy_DECREF(cpy_r_r41);
-    cpy_r_r45 = cpy_r_r44 >= 0;
-    if (unlikely(!cpy_r_r45)) {
+    cpy_r_r43 = CPyStatic_hashing___globals;
+    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TValue' */
+    cpy_r_r45 = CPyDict_SetItem(cpy_r_r43, cpy_r_r44, cpy_r_r42);
+    CPy_DECREF(cpy_r_r42);
+    cpy_r_r46 = cpy_r_r45 >= 0;
+    if (unlikely(!cpy_r_r46)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
-    cpy_r_r46 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TValue' */
-    cpy_r_r47 = CPyStatic_hashing___globals;
-    cpy_r_r48 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TypeVar' */
-    cpy_r_r49 = CPyDict_GetItem(cpy_r_r47, cpy_r_r48);
+    cpy_r_r47 = CPyTuple_LoadEmptyTupleConstant();
+    cpy_r_r48 = (PyObject *)&PyType_Type;
+    cpy_r_r49 = CPy_CalculateMetaclass(cpy_r_r48, cpy_r_r47);
     if (unlikely(cpy_r_r49 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL73;
     }
-    PyObject *cpy_r_r50[1] = {cpy_r_r46};
-    cpy_r_r51 = (PyObject **)&cpy_r_r50;
-    cpy_r_r52 = PyObject_Vectorcall(cpy_r_r49, cpy_r_r51, 1, 0);
-    CPy_DECREF(cpy_r_r49);
-    if (unlikely(cpy_r_r52 == NULL)) {
+    cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
+    cpy_r_r51 = PyObject_HasAttr(cpy_r_r49, cpy_r_r50);
+    if (!cpy_r_r51) goto CPyL20;
+    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AttributeDict' */
+    cpy_r_r53 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
+    cpy_r_r54 = CPyObject_GetAttr(cpy_r_r49, cpy_r_r53);
+    if (unlikely(cpy_r_r54 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL73;
     }
-    cpy_r_r53 = CPyStatic_hashing___globals;
-    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'TValue' */
-    cpy_r_r55 = CPyDict_SetItem(cpy_r_r53, cpy_r_r54, cpy_r_r52);
-    CPy_DECREF(cpy_r_r52);
-    cpy_r_r56 = cpy_r_r55 >= 0;
-    if (unlikely(!cpy_r_r56)) {
+    PyObject *cpy_r_r55[2] = {cpy_r_r52, cpy_r_r47};
+    cpy_r_r56 = (PyObject **)&cpy_r_r55;
+    cpy_r_r57 = PyObject_Vectorcall(cpy_r_r54, cpy_r_r56, 2, 0);
+    CPy_DECREF(cpy_r_r54);
+    if (unlikely(cpy_r_r57 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL73;
     }
-    cpy_r_r57 = CPyTuple_LoadEmptyTupleConstant();
-    cpy_r_r58 = (PyObject *)&PyType_Type;
-    cpy_r_r59 = CPy_CalculateMetaclass(cpy_r_r58, cpy_r_r57);
-    if (unlikely(cpy_r_r59 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL74;
-    }
-    cpy_r_r60 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
-    cpy_r_r61 = PyObject_HasAttr(cpy_r_r59, cpy_r_r60);
-    if (!cpy_r_r61) goto CPyL21;
-    cpy_r_r62 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AttributeDict' */
-    cpy_r_r63 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
-    cpy_r_r64 = CPyObject_GetAttr(cpy_r_r59, cpy_r_r63);
-    if (unlikely(cpy_r_r64 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL74;
-    }
-    PyObject *cpy_r_r65[2] = {cpy_r_r62, cpy_r_r57};
-    cpy_r_r66 = (PyObject **)&cpy_r_r65;
-    cpy_r_r67 = PyObject_Vectorcall(cpy_r_r64, cpy_r_r66, 2, 0);
-    CPy_DECREF(cpy_r_r64);
-    if (unlikely(cpy_r_r67 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL74;
-    }
-    if (likely(PyDict_Check(cpy_r_r67)))
-        cpy_r_r68 = cpy_r_r67;
+    if (likely(PyDict_Check(cpy_r_r57)))
+        cpy_r_r58 = cpy_r_r57;
     else {
-        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "<module>", 32, CPyStatic_hashing___globals, "dict", cpy_r_r67);
-        goto CPyL74;
+        CPy_TypeErrorTraceback("dank_mids/helpers/hashing.py", "<module>", 31, CPyStatic_hashing___globals, "dict", cpy_r_r57);
+        goto CPyL73;
     }
-    cpy_r_r69 = cpy_r_r68;
-    goto CPyL23;
-CPyL21: ;
-    cpy_r_r70 = PyDict_New();
-    if (unlikely(cpy_r_r70 == NULL)) {
+    cpy_r_r59 = cpy_r_r58;
+    goto CPyL22;
+CPyL20: ;
+    cpy_r_r60 = PyDict_New();
+    if (unlikely(cpy_r_r60 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL73;
+    }
+    cpy_r_r59 = cpy_r_r60;
+CPyL22: ;
+    cpy_r_r61 = PyDict_New();
+    if (unlikely(cpy_r_r61 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL74;
     }
-    cpy_r_r69 = cpy_r_r70;
-CPyL23: ;
-    cpy_r_r71 = PyDict_New();
-    if (unlikely(cpy_r_r71 == NULL)) {
+    cpy_r_r62 = CPyDef_hashing_____init___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r62 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL75;
     }
-    cpy_r_r72 = CPyDef_hashing_____init___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r72 == NULL)) {
+    cpy_r_r63 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__init__' */
+    cpy_r_r64 = CPyDict_SetItem(cpy_r_r59, cpy_r_r63, cpy_r_r62);
+    CPy_DECREF_NO_IMM(cpy_r_r62);
+    cpy_r_r65 = cpy_r_r64 >= 0;
+    if (unlikely(!cpy_r_r65)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r66 = CPyDef_hashing_____hash___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r66 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r67 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__hash__' */
+    cpy_r_r68 = CPyDict_SetItem(cpy_r_r59, cpy_r_r67, cpy_r_r66);
+    CPy_DECREF_NO_IMM(cpy_r_r66);
+    cpy_r_r69 = cpy_r_r68 >= 0;
+    if (unlikely(!cpy_r_r69)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r70 = CPyDef_hashing_____eq___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r70 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r71 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__eq__' */
+    cpy_r_r72 = CPyDict_SetItem(cpy_r_r59, cpy_r_r71, cpy_r_r70);
+    CPy_DECREF_NO_IMM(cpy_r_r70);
+    cpy_r_r73 = cpy_r_r72 >= 0;
+    if (unlikely(!cpy_r_r73)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r74 = CPyDef_hashing_____setattr___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r74 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r75 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__setattr__' */
+    cpy_r_r76 = CPyDict_SetItem(cpy_r_r59, cpy_r_r75, cpy_r_r74);
+    CPy_DECREF_NO_IMM(cpy_r_r74);
+    cpy_r_r77 = cpy_r_r76 >= 0;
+    if (unlikely(!cpy_r_r77)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r78 = CPyDef_hashing_____delattr___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r78 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r79 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__delattr__' */
+    cpy_r_r80 = CPyDict_SetItem(cpy_r_r59, cpy_r_r79, cpy_r_r78);
+    CPy_DECREF_NO_IMM(cpy_r_r78);
+    cpy_r_r81 = cpy_r_r80 >= 0;
+    if (unlikely(!cpy_r_r81)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r82 = CPyDef_hashing_____getitem___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r82 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r83 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__getitem__' */
+    cpy_r_r84 = CPyDict_SetItem(cpy_r_r59, cpy_r_r83, cpy_r_r82);
+    CPy_DECREF_NO_IMM(cpy_r_r82);
+    cpy_r_r85 = cpy_r_r84 >= 0;
+    if (unlikely(!cpy_r_r85)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r86 = CPyDef_hashing_____iter___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r86 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__iter__' */
+    cpy_r_r88 = CPyDict_SetItem(cpy_r_r59, cpy_r_r87, cpy_r_r86);
+    CPy_DECREF_NO_IMM(cpy_r_r86);
+    cpy_r_r89 = cpy_r_r88 >= 0;
+    if (unlikely(!cpy_r_r89)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r90 = CPyDef_hashing_____len___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r90 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__len__' */
+    cpy_r_r92 = CPyDict_SetItem(cpy_r_r59, cpy_r_r91, cpy_r_r90);
+    CPy_DECREF_NO_IMM(cpy_r_r90);
+    cpy_r_r93 = cpy_r_r92 >= 0;
+    if (unlikely(!cpy_r_r93)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r94 = CPyDef_hashing_____repr___3_AttributeDict_obj();
+    if (unlikely(cpy_r_r94 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r95 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__repr__' */
+    cpy_r_r96 = CPyDict_SetItem(cpy_r_r59, cpy_r_r95, cpy_r_r94);
+    CPy_DECREF_NO_IMM(cpy_r_r94);
+    cpy_r_r97 = cpy_r_r96 >= 0;
+    if (unlikely(!cpy_r_r97)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r98 = CPyDef_hashing____repr_pretty__AttributeDict_obj();
+    if (unlikely(cpy_r_r98 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_repr_pretty_' */
+    cpy_r_r100 = CPyDict_SetItem(cpy_r_r59, cpy_r_r99, cpy_r_r98);
+    CPy_DECREF_NO_IMM(cpy_r_r98);
+    cpy_r_r101 = cpy_r_r100 >= 0;
+    if (unlikely(!cpy_r_r101)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r102 = CPyDef_hashing___recursive_AttributeDict_obj();
+    if (unlikely(cpy_r_r102 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r103 = CPyModule_builtins;
+    cpy_r_r104 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'classmethod' */
+    cpy_r_r105 = CPyObject_GetAttr(cpy_r_r103, cpy_r_r104);
+    if (unlikely(cpy_r_r105 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL76;
     }
-    cpy_r_r73 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__init__' */
-    cpy_r_r74 = CPyDict_SetItem(cpy_r_r69, cpy_r_r73, cpy_r_r72);
-    CPy_DECREF_NO_IMM(cpy_r_r72);
-    cpy_r_r75 = cpy_r_r74 >= 0;
-    if (unlikely(!cpy_r_r75)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r76 = CPyDef_hashing_____hash___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r76 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__hash__' */
-    cpy_r_r78 = CPyDict_SetItem(cpy_r_r69, cpy_r_r77, cpy_r_r76);
-    CPy_DECREF_NO_IMM(cpy_r_r76);
-    cpy_r_r79 = cpy_r_r78 >= 0;
-    if (unlikely(!cpy_r_r79)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r80 = CPyDef_hashing_____eq___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r80 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r81 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__eq__' */
-    cpy_r_r82 = CPyDict_SetItem(cpy_r_r69, cpy_r_r81, cpy_r_r80);
-    CPy_DECREF_NO_IMM(cpy_r_r80);
-    cpy_r_r83 = cpy_r_r82 >= 0;
-    if (unlikely(!cpy_r_r83)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r84 = CPyDef_hashing_____setattr___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r84 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r85 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__setattr__' */
-    cpy_r_r86 = CPyDict_SetItem(cpy_r_r69, cpy_r_r85, cpy_r_r84);
-    CPy_DECREF_NO_IMM(cpy_r_r84);
-    cpy_r_r87 = cpy_r_r86 >= 0;
-    if (unlikely(!cpy_r_r87)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r88 = CPyDef_hashing_____delattr___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r88 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r89 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__delattr__' */
-    cpy_r_r90 = CPyDict_SetItem(cpy_r_r69, cpy_r_r89, cpy_r_r88);
-    CPy_DECREF_NO_IMM(cpy_r_r88);
-    cpy_r_r91 = cpy_r_r90 >= 0;
-    if (unlikely(!cpy_r_r91)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r92 = CPyDef_hashing_____getitem___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r92 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r93 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__getitem__' */
-    cpy_r_r94 = CPyDict_SetItem(cpy_r_r69, cpy_r_r93, cpy_r_r92);
-    CPy_DECREF_NO_IMM(cpy_r_r92);
-    cpy_r_r95 = cpy_r_r94 >= 0;
-    if (unlikely(!cpy_r_r95)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r96 = CPyDef_hashing_____iter___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r96 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r97 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__iter__' */
-    cpy_r_r98 = CPyDict_SetItem(cpy_r_r69, cpy_r_r97, cpy_r_r96);
-    CPy_DECREF_NO_IMM(cpy_r_r96);
-    cpy_r_r99 = cpy_r_r98 >= 0;
-    if (unlikely(!cpy_r_r99)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r100 = CPyDef_hashing_____len___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r100 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r101 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__len__' */
-    cpy_r_r102 = CPyDict_SetItem(cpy_r_r69, cpy_r_r101, cpy_r_r100);
-    CPy_DECREF_NO_IMM(cpy_r_r100);
-    cpy_r_r103 = cpy_r_r102 >= 0;
-    if (unlikely(!cpy_r_r103)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r104 = CPyDef_hashing_____repr___3_AttributeDict_obj();
-    if (unlikely(cpy_r_r104 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r105 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__repr__' */
-    cpy_r_r106 = CPyDict_SetItem(cpy_r_r69, cpy_r_r105, cpy_r_r104);
-    CPy_DECREF_NO_IMM(cpy_r_r104);
-    cpy_r_r107 = cpy_r_r106 >= 0;
-    if (unlikely(!cpy_r_r107)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r108 = CPyDef_hashing____repr_pretty__AttributeDict_obj();
+    PyObject *cpy_r_r106[1] = {cpy_r_r102};
+    cpy_r_r107 = (PyObject **)&cpy_r_r106;
+    cpy_r_r108 = PyObject_Vectorcall(cpy_r_r105, cpy_r_r107, 1, 0);
+    CPy_DECREF(cpy_r_r105);
     if (unlikely(cpy_r_r108 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL76;
     }
-    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_repr_pretty_' */
-    cpy_r_r110 = CPyDict_SetItem(cpy_r_r69, cpy_r_r109, cpy_r_r108);
-    CPy_DECREF_NO_IMM(cpy_r_r108);
+    CPy_DECREF_NO_IMM(cpy_r_r102);
+    cpy_r_r109 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'recursive' */
+    cpy_r_r110 = CPyDict_SetItem(cpy_r_r59, cpy_r_r109, cpy_r_r108);
+    CPy_DECREF(cpy_r_r108);
     cpy_r_r111 = cpy_r_r110 >= 0;
     if (unlikely(!cpy_r_r111)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
+        goto CPyL75;
     }
-    cpy_r_r112 = CPyDef_hashing___recursive_AttributeDict_obj();
+    cpy_r_r112 = CPyDef_hashing___keys_AttributeDict_obj();
     if (unlikely(cpy_r_r112 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
+        goto CPyL75;
     }
-    cpy_r_r113 = CPyModule_builtins;
-    cpy_r_r114 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'classmethod' */
-    cpy_r_r115 = CPyObject_GetAttr(cpy_r_r113, cpy_r_r114);
-    if (unlikely(cpy_r_r115 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL77;
-    }
-    PyObject *cpy_r_r116[1] = {cpy_r_r112};
-    cpy_r_r117 = (PyObject **)&cpy_r_r116;
-    cpy_r_r118 = PyObject_Vectorcall(cpy_r_r115, cpy_r_r117, 1, 0);
-    CPy_DECREF(cpy_r_r115);
-    if (unlikely(cpy_r_r118 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL77;
-    }
+    cpy_r_r113 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'keys' */
+    cpy_r_r114 = CPyDict_SetItem(cpy_r_r59, cpy_r_r113, cpy_r_r112);
     CPy_DECREF_NO_IMM(cpy_r_r112);
-    cpy_r_r119 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'recursive' */
-    cpy_r_r120 = CPyDict_SetItem(cpy_r_r69, cpy_r_r119, cpy_r_r118);
-    CPy_DECREF(cpy_r_r118);
-    cpy_r_r121 = cpy_r_r120 >= 0;
-    if (unlikely(!cpy_r_r121)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r122 = CPyDef_hashing___keys_AttributeDict_obj();
-    if (unlikely(cpy_r_r122 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r123 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'keys' */
-    cpy_r_r124 = CPyDict_SetItem(cpy_r_r69, cpy_r_r123, cpy_r_r122);
-    CPy_DECREF_NO_IMM(cpy_r_r122);
-    cpy_r_r125 = cpy_r_r124 >= 0;
-    if (unlikely(!cpy_r_r125)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r126 = CPyDef_hashing___values_AttributeDict_obj();
-    if (unlikely(cpy_r_r126 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r127 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'values' */
-    cpy_r_r128 = CPyDict_SetItem(cpy_r_r69, cpy_r_r127, cpy_r_r126);
-    CPy_DECREF_NO_IMM(cpy_r_r126);
-    cpy_r_r129 = cpy_r_r128 >= 0;
-    if (unlikely(!cpy_r_r129)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r130 = CPyDef_hashing___items_AttributeDict_obj();
-    if (unlikely(cpy_r_r130 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r131 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'items' */
-    cpy_r_r132 = CPyDict_SetItem(cpy_r_r69, cpy_r_r131, cpy_r_r130);
-    CPy_DECREF_NO_IMM(cpy_r_r130);
-    cpy_r_r133 = cpy_r_r132 >= 0;
-    if (unlikely(!cpy_r_r133)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL76;
-    }
-    cpy_r_r134 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AttributeDict' */
-    cpy_r_r135 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__annotations__' */
-    cpy_r_r136 = CPyDict_SetItem(cpy_r_r69, cpy_r_r135, cpy_r_r71);
-    CPy_DECREF(cpy_r_r71);
-    cpy_r_r137 = cpy_r_r136 >= 0;
-    if (unlikely(!cpy_r_r137)) {
+    cpy_r_r115 = cpy_r_r114 >= 0;
+    if (unlikely(!cpy_r_r115)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL75;
     }
-    cpy_r_r138 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc filler docstring' */
-    cpy_r_r139 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__doc__' */
-    cpy_r_r140 = CPyDict_SetItem(cpy_r_r69, cpy_r_r139, cpy_r_r138);
-    cpy_r_r141 = cpy_r_r140 >= 0;
-    if (unlikely(!cpy_r_r141)) {
+    cpy_r_r116 = CPyDef_hashing___values_AttributeDict_obj();
+    if (unlikely(cpy_r_r116 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL75;
     }
-    cpy_r_r142 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers.hashing' */
-    cpy_r_r143 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__module__' */
-    cpy_r_r144 = CPyDict_SetItem(cpy_r_r69, cpy_r_r143, cpy_r_r142);
-    cpy_r_r145 = cpy_r_r144 >= 0;
-    if (unlikely(!cpy_r_r145)) {
+    cpy_r_r117 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'values' */
+    cpy_r_r118 = CPyDict_SetItem(cpy_r_r59, cpy_r_r117, cpy_r_r116);
+    CPy_DECREF_NO_IMM(cpy_r_r116);
+    cpy_r_r119 = cpy_r_r118 >= 0;
+    if (unlikely(!cpy_r_r119)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL75;
     }
-    PyObject *cpy_r_r146[3] = {cpy_r_r134, cpy_r_r57, cpy_r_r69};
-    cpy_r_r147 = (PyObject **)&cpy_r_r146;
-    cpy_r_r148 = PyObject_Vectorcall(cpy_r_r59, cpy_r_r147, 3, 0);
-    if (unlikely(cpy_r_r148 == NULL)) {
+    cpy_r_r120 = CPyDef_hashing___items_AttributeDict_obj();
+    if (unlikely(cpy_r_r120 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL75;
     }
-    CPy_DECREF(cpy_r_r69);
-    CPy_DECREF(cpy_r_r57);
-    cpy_r_r149 = CPyStatic_hashing___globals;
-    cpy_r_r150 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc_attr' */
-    cpy_r_r151 = CPyDict_GetItem(cpy_r_r149, cpy_r_r150);
-    if (unlikely(cpy_r_r151 == NULL)) {
+    cpy_r_r121 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'items' */
+    cpy_r_r122 = CPyDict_SetItem(cpy_r_r59, cpy_r_r121, cpy_r_r120);
+    CPy_DECREF_NO_IMM(cpy_r_r120);
+    cpy_r_r123 = cpy_r_r122 >= 0;
+    if (unlikely(!cpy_r_r123)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL75;
+    }
+    cpy_r_r124 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AttributeDict' */
+    cpy_r_r125 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__annotations__' */
+    cpy_r_r126 = CPyDict_SetItem(cpy_r_r59, cpy_r_r125, cpy_r_r61);
+    CPy_DECREF(cpy_r_r61);
+    cpy_r_r127 = cpy_r_r126 >= 0;
+    if (unlikely(!cpy_r_r127)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL74;
+    }
+    cpy_r_r128 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc filler docstring' */
+    cpy_r_r129 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__doc__' */
+    cpy_r_r130 = CPyDict_SetItem(cpy_r_r59, cpy_r_r129, cpy_r_r128);
+    cpy_r_r131 = cpy_r_r130 >= 0;
+    if (unlikely(!cpy_r_r131)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL74;
+    }
+    cpy_r_r132 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids.helpers.hashing' */
+    cpy_r_r133 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__module__' */
+    cpy_r_r134 = CPyDict_SetItem(cpy_r_r59, cpy_r_r133, cpy_r_r132);
+    cpy_r_r135 = cpy_r_r134 >= 0;
+    if (unlikely(!cpy_r_r135)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL74;
+    }
+    PyObject *cpy_r_r136[3] = {cpy_r_r124, cpy_r_r47, cpy_r_r59};
+    cpy_r_r137 = (PyObject **)&cpy_r_r136;
+    cpy_r_r138 = PyObject_Vectorcall(cpy_r_r49, cpy_r_r137, 3, 0);
+    if (unlikely(cpy_r_r138 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL74;
+    }
+    CPy_DECREF(cpy_r_r59);
+    CPy_DECREF(cpy_r_r47);
+    cpy_r_r139 = CPyStatic_hashing___globals;
+    cpy_r_r140 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc_attr' */
+    cpy_r_r141 = CPyDict_GetItem(cpy_r_r139, cpy_r_r140);
+    if (unlikely(cpy_r_r141 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL77;
+    }
+    cpy_r_r142 = 0 ? Py_True : Py_False;
+    PyObject *cpy_r_r143[1] = {cpy_r_r142};
+    cpy_r_r144 = (PyObject **)&cpy_r_r143;
+    cpy_r_r145 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('native_class',) */
+    cpy_r_r146 = PyObject_Vectorcall(cpy_r_r141, cpy_r_r144, 0, cpy_r_r145);
+    CPy_DECREF(cpy_r_r141);
+    if (unlikely(cpy_r_r146 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL77;
+    }
+    PyObject *cpy_r_r147[1] = {cpy_r_r138};
+    cpy_r_r148 = (PyObject **)&cpy_r_r147;
+    cpy_r_r149 = PyObject_Vectorcall(cpy_r_r146, cpy_r_r148, 1, 0);
+    CPy_DECREF(cpy_r_r146);
+    if (unlikely(cpy_r_r149 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL77;
+    }
+    CPy_DECREF(cpy_r_r138);
+    cpy_r_r150 = CPyStatic_hashing___globals;
+    cpy_r_r151 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'final' */
+    cpy_r_r152 = CPyDict_GetItem(cpy_r_r150, cpy_r_r151);
+    if (unlikely(cpy_r_r152 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL78;
     }
-    cpy_r_r152 = 0 ? Py_True : Py_False;
-    PyObject *cpy_r_r153[1] = {cpy_r_r152};
+    PyObject *cpy_r_r153[1] = {cpy_r_r149};
     cpy_r_r154 = (PyObject **)&cpy_r_r153;
-    cpy_r_r155 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('native_class',) */
-    cpy_r_r156 = PyObject_Vectorcall(cpy_r_r151, cpy_r_r154, 0, cpy_r_r155);
-    CPy_DECREF(cpy_r_r151);
-    if (unlikely(cpy_r_r156 == NULL)) {
+    cpy_r_r155 = PyObject_Vectorcall(cpy_r_r152, cpy_r_r154, 1, 0);
+    CPy_DECREF(cpy_r_r152);
+    if (unlikely(cpy_r_r155 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL78;
     }
-    PyObject *cpy_r_r157[1] = {cpy_r_r148};
-    cpy_r_r158 = (PyObject **)&cpy_r_r157;
-    cpy_r_r159 = PyObject_Vectorcall(cpy_r_r156, cpy_r_r158, 1, 0);
-    CPy_DECREF(cpy_r_r156);
-    if (unlikely(cpy_r_r159 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL78;
-    }
-    CPy_DECREF(cpy_r_r148);
-    cpy_r_r160 = CPyStatic_hashing___globals;
-    cpy_r_r161 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'final' */
-    cpy_r_r162 = CPyDict_GetItem(cpy_r_r160, cpy_r_r161);
-    if (unlikely(cpy_r_r162 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL79;
-    }
-    PyObject *cpy_r_r163[1] = {cpy_r_r159};
-    cpy_r_r164 = (PyObject **)&cpy_r_r163;
-    cpy_r_r165 = PyObject_Vectorcall(cpy_r_r162, cpy_r_r164, 1, 0);
-    CPy_DECREF(cpy_r_r162);
-    if (unlikely(cpy_r_r165 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL79;
-    }
-    CPy_DECREF(cpy_r_r159);
-    CPyType_hashing___AttributeDict = (PyTypeObject *)cpy_r_r165;
+    CPy_DECREF(cpy_r_r149);
+    CPyType_hashing___AttributeDict = (PyTypeObject *)cpy_r_r155;
     CPy_INCREF(CPyType_hashing___AttributeDict);
-    cpy_r_r166 = CPyStatic_hashing___globals;
-    cpy_r_r167 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AttributeDict' */
-    cpy_r_r168 = PyDict_SetItem(cpy_r_r166, cpy_r_r167, cpy_r_r165);
-    CPy_DECREF(cpy_r_r165);
-    cpy_r_r169 = cpy_r_r168 >= 0;
-    if (unlikely(!cpy_r_r169)) {
+    cpy_r_r156 = CPyStatic_hashing___globals;
+    cpy_r_r157 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'AttributeDict' */
+    cpy_r_r158 = PyDict_SetItem(cpy_r_r156, cpy_r_r157, cpy_r_r155);
+    CPy_DECREF(cpy_r_r155);
+    cpy_r_r159 = cpy_r_r158 >= 0;
+    if (unlikely(!cpy_r_r159)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
-    cpy_r_r170 = (PyObject *)CPyType_hashing___AttributeDict;
-    cpy_r_r171 = CPyStatic_hashing___globals;
-    cpy_r_r172 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Hashable' */
-    cpy_r_r173 = CPyDict_GetItem(cpy_r_r171, cpy_r_r172);
-    if (unlikely(cpy_r_r173 == NULL)) {
+    cpy_r_r160 = (PyObject *)CPyType_hashing___AttributeDict;
+    cpy_r_r161 = CPyStatic_hashing___globals;
+    cpy_r_r162 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'Hashable' */
+    cpy_r_r163 = CPyDict_GetItem(cpy_r_r161, cpy_r_r162);
+    if (unlikely(cpy_r_r163 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
-    cpy_r_r174 = (PyObject *)CPyType_hashing___AttributeDict;
-    cpy_r_r175 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'register' */
-    PyObject *cpy_r_r176[2] = {cpy_r_r173, cpy_r_r174};
-    cpy_r_r177 = (PyObject **)&cpy_r_r176;
-    cpy_r_r178 = PyObject_VectorcallMethod(cpy_r_r175, cpy_r_r177, 9223372036854775810ULL, 0);
-    if (unlikely(cpy_r_r178 == NULL)) {
+    cpy_r_r164 = (PyObject *)CPyType_hashing___AttributeDict;
+    cpy_r_r165 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'register' */
+    PyObject *cpy_r_r166[2] = {cpy_r_r163, cpy_r_r164};
+    cpy_r_r167 = (PyObject **)&cpy_r_r166;
+    cpy_r_r168 = PyObject_VectorcallMethod(cpy_r_r165, cpy_r_r167, 9223372036854775810ULL, 0);
+    if (unlikely(cpy_r_r168 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL80;
+        goto CPyL79;
     } else
+        goto CPyL80;
+CPyL65: ;
+    CPy_DECREF(cpy_r_r163);
+    cpy_r_r169 = (PyObject **)&CPyModule_web3___datastructures;
+    PyObject **cpy_r_r170[1] = {cpy_r_r169};
+    cpy_r_r171 = (void *)&cpy_r_r170;
+    int64_t cpy_r_r172[1] = {231};
+    cpy_r_r173 = (void *)&cpy_r_r172;
+    cpy_r_r174 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* (('web3.datastructures', 'web3', 'web3'),) */
+    cpy_r_r175 = CPyStatic_hashing___globals;
+    cpy_r_r176 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids/helpers/hashing.py' */
+    cpy_r_r177 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '<module>' */
+    cpy_r_r178 = CPyImport_ImportMany(cpy_r_r174, cpy_r_r171, cpy_r_r175, cpy_r_r176, cpy_r_r177, cpy_r_r173);
+    if (!cpy_r_r178) goto CPyL71;
+    cpy_r_r179 = CPyStatic_hashing___globals;
+    cpy_r_r180 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'tupleize_lists_nested' */
+    cpy_r_r181 = CPyDict_GetItem(cpy_r_r179, cpy_r_r180);
+    if (unlikely(cpy_r_r181 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
+        goto CPyL71;
+    }
+    cpy_r_r182 = CPyStatic_hashing___globals;
+    cpy_r_r183 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'web3' */
+    cpy_r_r184 = CPyDict_GetItem(cpy_r_r182, cpy_r_r183);
+    if (unlikely(cpy_r_r184 == NULL)) {
+        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
         goto CPyL81;
-CPyL66: ;
-    CPy_DECREF(cpy_r_r173);
-    cpy_r_r179 = (PyObject **)&CPyModule_web3___datastructures;
-    PyObject **cpy_r_r180[1] = {cpy_r_r179};
-    cpy_r_r181 = (void *)&cpy_r_r180;
-    int64_t cpy_r_r182[1] = {232};
-    cpy_r_r183 = (void *)&cpy_r_r182;
-    cpy_r_r184 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* (('web3.datastructures', 'web3', 'web3'),) */
-    cpy_r_r185 = CPyStatic_hashing___globals;
-    cpy_r_r186 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'dank_mids/helpers/hashing.py' */
-    cpy_r_r187 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '<module>' */
-    cpy_r_r188 = CPyImport_ImportMany(cpy_r_r184, cpy_r_r181, cpy_r_r185, cpy_r_r186, cpy_r_r187, cpy_r_r183);
-    if (!cpy_r_r188) goto CPyL72;
-    cpy_r_r189 = CPyStatic_hashing___globals;
-    cpy_r_r190 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'tupleize_lists_nested' */
-    cpy_r_r191 = CPyDict_GetItem(cpy_r_r189, cpy_r_r190);
-    if (unlikely(cpy_r_r191 == NULL)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
     }
-    cpy_r_r192 = CPyStatic_hashing___globals;
-    cpy_r_r193 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'web3' */
-    cpy_r_r194 = CPyDict_GetItem(cpy_r_r192, cpy_r_r193);
-    if (unlikely(cpy_r_r194 == NULL)) {
+    cpy_r_r185 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'datastructures' */
+    cpy_r_r186 = CPyObject_GetAttr(cpy_r_r184, cpy_r_r185);
+    CPy_DECREF(cpy_r_r184);
+    if (unlikely(cpy_r_r186 == NULL)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL82;
+        goto CPyL81;
     }
-    cpy_r_r195 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'datastructures' */
-    cpy_r_r196 = CPyObject_GetAttr(cpy_r_r194, cpy_r_r195);
-    CPy_DECREF(cpy_r_r194);
-    if (unlikely(cpy_r_r196 == NULL)) {
+    cpy_r_r187 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'tupleize_lists_nested' */
+    cpy_r_r188 = PyObject_SetAttr(cpy_r_r186, cpy_r_r187, cpy_r_r181);
+    CPy_DECREF(cpy_r_r186);
+    CPy_DECREF(cpy_r_r181);
+    cpy_r_r189 = cpy_r_r188 >= 0;
+    if (unlikely(!cpy_r_r189)) {
         CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL82;
-    }
-    cpy_r_r197 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'tupleize_lists_nested' */
-    cpy_r_r198 = PyObject_SetAttr(cpy_r_r196, cpy_r_r197, cpy_r_r191);
-    CPy_DECREF(cpy_r_r196);
-    CPy_DECREF(cpy_r_r191);
-    cpy_r_r199 = cpy_r_r198 >= 0;
-    if (unlikely(!cpy_r_r199)) {
-        CPy_AddTraceback("dank_mids/helpers/hashing.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_hashing___globals);
-        goto CPyL72;
+        goto CPyL71;
     }
     return 1;
+CPyL71: ;
+    cpy_r_r190 = 2;
+    return cpy_r_r190;
 CPyL72: ;
-    cpy_r_r200 = 2;
-    return cpy_r_r200;
+    CPy_DecRef(cpy_r_r24);
+    goto CPyL71;
 CPyL73: ;
-    CPy_DecRef(cpy_r_r34);
-    goto CPyL72;
+    CPy_DecRef(cpy_r_r47);
+    goto CPyL71;
 CPyL74: ;
-    CPy_DecRef(cpy_r_r57);
-    goto CPyL72;
+    CPy_DecRef(cpy_r_r47);
+    CPy_DecRef(cpy_r_r59);
+    goto CPyL71;
 CPyL75: ;
-    CPy_DecRef(cpy_r_r57);
-    CPy_DecRef(cpy_r_r69);
-    goto CPyL72;
+    CPy_DecRef(cpy_r_r47);
+    CPy_DecRef(cpy_r_r59);
+    CPy_DecRef(cpy_r_r61);
+    goto CPyL71;
 CPyL76: ;
-    CPy_DecRef(cpy_r_r57);
-    CPy_DecRef(cpy_r_r69);
-    CPy_DecRef(cpy_r_r71);
-    goto CPyL72;
+    CPy_DecRef(cpy_r_r47);
+    CPy_DecRef(cpy_r_r59);
+    CPy_DecRef(cpy_r_r61);
+    CPy_DecRef(cpy_r_r102);
+    goto CPyL71;
 CPyL77: ;
-    CPy_DecRef(cpy_r_r57);
-    CPy_DecRef(cpy_r_r69);
-    CPy_DecRef(cpy_r_r71);
-    CPy_DecRef(cpy_r_r112);
-    goto CPyL72;
+    CPy_DecRef(cpy_r_r138);
+    goto CPyL71;
 CPyL78: ;
-    CPy_DecRef(cpy_r_r148);
-    goto CPyL72;
+    CPy_DecRef(cpy_r_r149);
+    goto CPyL71;
 CPyL79: ;
-    CPy_DecRef(cpy_r_r159);
-    goto CPyL72;
+    CPy_DecRef(cpy_r_r163);
+    goto CPyL71;
 CPyL80: ;
-    CPy_DecRef(cpy_r_r173);
-    goto CPyL72;
+    CPy_DECREF(cpy_r_r168);
+    goto CPyL65;
 CPyL81: ;
-    CPy_DECREF(cpy_r_r178);
-    goto CPyL66;
-CPyL82: ;
-    CPy_DecRef(cpy_r_r191);
-    goto CPyL72;
+    CPy_DecRef(cpy_r_r181);
+    goto CPyL71;
 }
 
 PyObject *CPyDef_lru_cache_____mypyc__lru_cache_lite_env_setup(PyObject *cpy_r_type);
@@ -119072,7 +119053,6 @@ int CPyGlobalsInit(void)
     CPyModule_typing = Py_None;
     CPyModule_dank_mids___helpers___hashing = Py_None;
     CPyModule_builtins = Py_None;
-    CPyModule_functools = Py_None;
     CPyModule_collections___abc = Py_None;
     CPyModule_typing = Py_None;
     CPyModule_mypy_extensions = Py_None;
@@ -119363,13 +119343,14 @@ const char * const CPyLit_Str[] = {
     "\001\v__setattr__",
     "\002<This data is immutable -- create a copy instead of modifying\004text",
     "\006\a<cycle>\006pretty\trecursive\bHashable\027Found unhashable type \'\003\': ",
-    "\006\034dank_mids/helpers/hashing.py\tItemsView\bKeysView\nValuesView\004TKey\005bound",
-    "\a\006TValue\rAttributeDict\b__hash__\006__eq__\v__delattr__\v__getitem__\b__iter__",
-    "\006\a__len__\b__repr__\r_repr_pretty_\vclassmethod\004keys\023web3.datastructures",
-    "\005\025tupleize_lists_nested\016datastructures\006object\023lru_cache_lite_wrap\005cache",
-    "\004\tParamSpec\003__P\031eth_getTransactionReceipt\veth_getCode",
-    "\005\022eth_getTransaction\016eth_getBlockBy\017eth_blockNumber\veth_getLogs\006trace_",
-    "\005\006debug_\016BYPASS_METHODS\aget_len\fshould_batch\aacquire",
+    "\a\tItemsView\bKeysView\nValuesView\004TKey\005bound\006TValue\rAttributeDict",
+    "\a\b__hash__\006__eq__\v__delattr__\v__getitem__\b__iter__\a__len__\b__repr__",
+    "\004\r_repr_pretty_\vclassmethod\004keys\023web3.datastructures",
+    "\003\034dank_mids/helpers/hashing.py\025tupleize_lists_nested\016datastructures",
+    "\005\006object\023lru_cache_lite_wrap\005cache\tParamSpec\003__P",
+    "\003\031eth_getTransactionReceipt\veth_getCode\022eth_getTransaction",
+    "\005\016eth_getBlockBy\017eth_blockNumber\veth_getLogs\006trace_\006debug_",
+    "\004\016BYPASS_METHODS\aget_len\fshould_batch\aacquire",
     "\002 wtf\?! %s with name %s is locked!\037cannot release un-acquired lock",
     "\a\arelease\006locked\bunlocked\n, waiters:\001<\005deque\006remove",
     "\003\025Lock is not acquired.\b__exit__\t__enter__",
@@ -119478,7 +119459,7 @@ const char * const CPyLit_Int[] = {
 const double CPyLit_Float[] = {0};
 const double CPyLit_Complex[] = {0};
 const int CPyLit_Tuple[] = {
-    239, 1, 11, 1, 17, 1, 29, 9, 31, 32, 33, 34, 35, 36, 37, 38, 39, 3,
+    237, 1, 11, 1, 17, 1, 29, 9, 31, 32, 33, 34, 35, 36, 37, 38, 39, 3,
     41, 41, 41, 1, 1155, 1, 44, 2, 20, 24, 2, 47, 48, 1, 50, 1, 52, 3, 32,
     34, 39, 1, 69, 1, 34, 1, 77, 1, 79, 3, 130, 130, 130, 1, 1167, 4, 32,
     132, 34, 133, 1, 134, 3, 150, 143, 151, 1, 154, 3, 165, 165, 165, 3,
@@ -119507,21 +119488,20 @@ const int CPyLit_Tuple[] = {
     48, 1, 696, 1, 709, 1, 710, 1, 720, 2, 726, 727, 5, 732, 151, 733,
     734, 735, 3, 740, 740, 740, 3, 741, 741, 741, 3, 1180, 1306, 1307, 2,
     728, 725, 1, 744, 1, 731, 5, 32, 34, 761, 36, 39, 3, 327, 337, 360, 1,
-    762, 2, 34, 615, 3, 283, 283, 283, 1, 1316, 1, 779, 6, 32, 34, 761,
-    36, 38, 39, 6, 783, 360, 784, 338, 169, 785, 1, 787, 3, 800, 93, 93,
-    1, 1322, 1, 36, 1, 806, 1, 733, 3, 323, 323, 323, 3, 255, 255, 833, 4,
-    1180, 1327, 1307, 1328, 4, 835, 29, 106, 836, 5, 837, 34, 615, 36, 39,
-    2, 1173, 1307, 3, 32, 327, 34, 1, 846, 1, 370, 1, 847, 1, 849, 1, 872,
-    1, 237, 2, 705, 827, 1, 85, 1, 883, 1, 255, 7, 31, 32, 706, 837, 34,
-    36, 39, 2, 327, 337, 1, 1278, 1, 691, 1, 908, 1, 901, 2, 932, 34, 3,
-    524, 933, 933, 1, 1351, 1, 935, 1, 936, 3, 460, 1000, 556, 1, 253, 1,
-    1030, 10, 32, 706, 34, 168, 615, 169, 1031, 37, 38, 39, 3, 1032, 1032,
-    1032, 2, 1155, 1359, 1, 552, 3, 935, 592, 134, 1, 1035, 1, 990, 1,
-    992, 2, 370, 371, 1, 1003, 1, 68, 1, 75, 1, 193, 4, 20, 24, 998, 609,
-    1, 243, 1, 999, 2, 50, 1001, 1, 1037, 2, 1027, 976, 3, 1039, 987, 988,
-    1, 1041, 3, 1043, 981, 611, 2, 1073, 1074, 1, 1076, 1, 1078, 3, 78,
-    78, 78, 2, 1155, 1383, 1, 1080, 2, 204, 44, 1, 1081, 2, 1089, 1090, 1,
-    1089
+    762, 2, 34, 615, 1, 779, 6, 32, 34, 761, 36, 38, 39, 6, 782, 360, 783,
+    338, 169, 784, 1, 786, 3, 799, 93, 93, 1, 1320, 1, 36, 1, 806, 1, 733,
+    3, 323, 323, 323, 3, 255, 255, 833, 4, 1180, 1325, 1307, 1326, 4, 835,
+    29, 106, 836, 5, 837, 34, 615, 36, 39, 2, 1173, 1307, 3, 32, 327, 34,
+    1, 846, 1, 370, 1, 847, 1, 849, 1, 872, 1, 237, 2, 705, 827, 1, 85, 1,
+    883, 1, 255, 7, 31, 32, 706, 837, 34, 36, 39, 2, 327, 337, 1, 1278, 1,
+    691, 1, 908, 1, 901, 2, 932, 34, 3, 524, 933, 933, 1, 1349, 1, 935, 1,
+    936, 3, 460, 1000, 556, 1, 253, 1, 1030, 10, 32, 706, 34, 168, 615,
+    169, 1031, 37, 38, 39, 3, 1032, 1032, 1032, 2, 1155, 1357, 1, 552, 3,
+    935, 592, 134, 1, 1035, 1, 990, 1, 992, 2, 370, 371, 1, 1003, 1, 68,
+    1, 75, 1, 193, 4, 20, 24, 998, 609, 1, 243, 1, 999, 2, 50, 1001, 1,
+    1037, 2, 1027, 976, 3, 1039, 987, 988, 1, 1041, 3, 1043, 981, 611, 2,
+    1073, 1074, 1, 1076, 1, 1078, 3, 78, 78, 78, 2, 1155, 1381, 1, 1080,
+    2, 204, 44, 1, 1081, 2, 1089, 1090, 1, 1089
 };
 const int CPyLit_FrozenSet[] = {1, 2, 809, 810};
 CPyModule *CPyModule_dank_mids____batch__internal = NULL;
