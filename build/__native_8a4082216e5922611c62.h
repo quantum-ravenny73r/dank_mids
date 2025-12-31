@@ -1,5 +1,5 @@
-#ifndef MYPYC_NATIVE_69b73213a18ea35ebf2c_H
-#define MYPYC_NATIVE_69b73213a18ea35ebf2c_H
+#ifndef MYPYC_NATIVE_8a4082216e5922611c62_H
+#define MYPYC_NATIVE_8a4082216e5922611c62_H
 #include <Python.h>
 #include <CPy.h>
 #ifndef MYPYC_DECLARED_tuple_T3CIO
@@ -81,6 +81,22 @@ typedef struct tuple_T4CIOO {
 } tuple_T4CIOO;
 #endif
 
+#ifndef MYPYC_DECLARED_tuple_T10OOOOOOOOOO
+#define MYPYC_DECLARED_tuple_T10OOOOOOOOOO
+typedef struct tuple_T10OOOOOOOOOO {
+    PyObject *f0;
+    PyObject *f1;
+    PyObject *f2;
+    PyObject *f3;
+    PyObject *f4;
+    PyObject *f5;
+    PyObject *f6;
+    PyObject *f7;
+    PyObject *f8;
+    PyObject *f9;
+} tuple_T10OOOOOOOOOO;
+#endif
+
 #ifndef MYPYC_DECLARED_tuple_T2CO
 #define MYPYC_DECLARED_tuple_T2CO
 typedef struct tuple_T2CO {
@@ -134,22 +150,6 @@ typedef struct tuple_T4OIOO {
     PyObject *f2;
     PyObject *f3;
 } tuple_T4OIOO;
-#endif
-
-#ifndef MYPYC_DECLARED_tuple_T10OOOOOOOOOO
-#define MYPYC_DECLARED_tuple_T10OOOOOOOOOO
-typedef struct tuple_T10OOOOOOOOOO {
-    PyObject *f0;
-    PyObject *f1;
-    PyObject *f2;
-    PyObject *f3;
-    PyObject *f4;
-    PyObject *f5;
-    PyObject *f6;
-    PyObject *f7;
-    PyObject *f8;
-    PyObject *f9;
-} tuple_T10OOOOOOOOOO;
 #endif
 
 typedef struct {

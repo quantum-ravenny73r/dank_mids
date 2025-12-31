@@ -1,8 +1,8 @@
-#ifndef MYPYC_LIBRT_INTERNAL_69b73213a18ea35ebf2c_H
-#define MYPYC_LIBRT_INTERNAL_69b73213a18ea35ebf2c_H
+#ifndef MYPYC_LIBRT_INTERNAL_8a4082216e5922611c62_H
+#define MYPYC_LIBRT_INTERNAL_8a4082216e5922611c62_H
 #include <Python.h>
 #include <CPy.h>
-#include "__native_69b73213a18ea35ebf2c.h"
+#include "__native_8a4082216e5922611c62.h"
 
 int CPyGlobalsInit(void);
 
@@ -137,6 +137,9 @@ extern PyObject *CPyStatic_overloaded___globals;
 extern PyObject *CPyStatic_types___globals;
 extern CPyModule *CPyModule_brownie___typing;
 extern CPyModule *CPyModule_dank_mids___brownie_patch____method;
+extern CPyModule *CPyModule_dank_mids___constants__internal;
+extern CPyModule *CPyModule_dank_mids___constants;
+extern PyObject *CPyStatic_constants___globals;
 extern CPyModule *CPyModule_dank_mids___controller__internal;
 extern CPyModule *CPyModule_dank_mids___controller;
 extern PyObject *CPyStatic_controller___globals;
@@ -155,6 +158,10 @@ extern CPyModule *CPyModule_dank_mids___helpers____rate_limit__internal;
 extern CPyModule *CPyModule_dank_mids___helpers____rate_limit;
 extern CPyModule *CPyModule_dank_mids___helpers____requester__internal;
 extern CPyModule *CPyModule_dank_mids___helpers____requester;
+extern CPyModule *CPyModule_dank_mids___ENVIRONMENT_VARIABLES__internal;
+extern CPyModule *CPyModule_dank_mids___ENVIRONMENT_VARIABLES;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___globals;
+extern CPyModule *CPyModule_dank_mids____mode;
 extern PyObject *CPyStatic_helpers___globals;
 extern CPyModule *CPyModule_dank_mids___helpers____gather__internal;
 extern CPyModule *CPyModule_dank_mids___helpers____gather;
@@ -165,8 +172,6 @@ extern CPyModule *CPyModule_faster_eth_abi___abi;
 extern CPyModule *CPyModule_msgspec___json;
 extern PyObject *CPyStatic__errors___globals;
 extern CPyModule *CPyModule_web3___exceptions;
-extern CPyModule *CPyModule_dank_mids___constants__internal;
-extern CPyModule *CPyModule_dank_mids___constants;
 extern PyObject *CPyStatic__gather___globals;
 extern CPyModule *CPyModule_a_sync___asyncio;
 extern PyObject *CPyStatic__rate_limit___globals;
@@ -202,11 +207,6 @@ extern PyObject *CPyStatic_stats___globals;
 extern CPyModule *CPyModule_concurrent___futures;
 extern CPyModule *CPyModule_copy;
 extern CPyModule *CPyModule_typed_envs___registry;
-extern PyObject *CPyStatic_constants___globals;
-extern CPyModule *CPyModule_dank_mids___ENVIRONMENT_VARIABLES__internal;
-extern CPyModule *CPyModule_dank_mids___ENVIRONMENT_VARIABLES;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___globals;
-extern CPyModule *CPyModule_dank_mids____mode;
 extern PyObject *CPyStatic__batch___logger;
 extern PyObject *CPyStatic__batch___igather;
 extern PyTypeObject *CPyType__batch___DankBatch;
@@ -692,6 +692,16 @@ extern PyObject *CPyPy_types___DankOverloadedMethod____add_fn(PyObject *self, Py
 extern PyObject *CPyDef_types____get_method_object(PyObject *cpy_r_address, PyObject *cpy_r_abi, PyObject *cpy_r_name, PyObject *cpy_r_owner, PyObject *cpy_r_natspec);
 extern PyObject *CPyPy_types____get_method_object(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern char CPyDef_types_____top_level__(void);
+extern PyObject *CPyStatic_constants___TOO_MUCH_DATA_ERRS;
+extern PyObject *CPyStatic_constants___RETRY_ERRS;
+extern PyObject *CPyStatic_constants___GAS_LIMIT;
+extern PyObject *CPyStatic_constants___MULTICALL2_OVERRIDE_CODE;
+extern PyObject *CPyStatic_constants___MULTICALL3_OVERRIDE_CODE;
+extern PyObject *CPyStatic_constants___MULTICALL2_DEPLOY_BLOCKS;
+extern PyObject *CPyStatic_constants___MULTICALL3_DEPLOY_BLOCKS;
+extern tuple_T10OOOOOOOOOO CPyStatic_constants___BAD_HEXES;
+extern tuple_T2OO CPyStatic_constants___REVERT_SELECTORS;
+extern char CPyDef_constants_____top_level__(void);
 extern PyObject *CPyStatic_controller___logger;
 extern PyObject *CPyStatic_controller___instances;
 extern PyObject *CPyStatic_controller___cgather;
@@ -791,6 +801,28 @@ extern PyObject *CPyPy_controller___DankMiddlewareController____start_new_batch(
 extern PyObject *CPyDef_controller____get_client_version(PyObject *cpy_r_sync_w3);
 extern PyObject *CPyPy_controller____get_client_version(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern char CPyDef_controller_____top_level__(void);
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___logger;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___OPERATION_MODE;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___MAX_MULTICALL_SIZE;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___MAX_JSONRPC_BATCH_SIZE;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___REQUESTS_PER_SECOND;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___MIN_REQUESTS_PER_SECOND;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___demo_mode;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___DEMO_MODE;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___ganache_fork;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___GANACHE_FORK;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___AIOHTTP_TIMEOUT;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___brownie_semaphore;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___BROWNIE_CALL_SEMAPHORE;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___BROWNIE_ENCODER_SEMAPHORE;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___COLLECTION_FACTOR;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___USE_FULL_REQUEST;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___DEBUG;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___EXPORT_STATS;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___COLLECT_STATS;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___STUCK_CALL_TIMEOUT;
+extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___method_semaphores;
+extern char CPyDef_ENVIRONMENT_VARIABLES_____top_level__(void);
 extern char CPyDef_helpers_____top_level__(void);
 extern PyObject *CPyStatic__codec___HexBytes;
 extern PyObject *CPyStatic__codec___Raw;
@@ -1578,36 +1610,4 @@ extern PyObject *CPyPy_stats____SentryExporter___push_envs(PyObject *self, PyObj
 extern char CPyDef_stats____SentryExporter_____mypyc_defaults_setup(PyObject *cpy_r___mypyc_self__);
 extern PyObject *CPyPy_stats____SentryExporter_____mypyc_defaults_setup(PyObject *self, PyObject *const *args, size_t nargs, PyObject *kwnames);
 extern char CPyDef_stats_____top_level__(void);
-extern PyObject *CPyStatic_constants___TOO_MUCH_DATA_ERRS;
-extern PyObject *CPyStatic_constants___RETRY_ERRS;
-extern PyObject *CPyStatic_constants___GAS_LIMIT;
-extern PyObject *CPyStatic_constants___MULTICALL2_OVERRIDE_CODE;
-extern PyObject *CPyStatic_constants___MULTICALL3_OVERRIDE_CODE;
-extern PyObject *CPyStatic_constants___MULTICALL2_DEPLOY_BLOCKS;
-extern PyObject *CPyStatic_constants___MULTICALL3_DEPLOY_BLOCKS;
-extern tuple_T10OOOOOOOOOO CPyStatic_constants___BAD_HEXES;
-extern tuple_T2OO CPyStatic_constants___REVERT_SELECTORS;
-extern char CPyDef_constants_____top_level__(void);
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___logger;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___OPERATION_MODE;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___MAX_MULTICALL_SIZE;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___MAX_JSONRPC_BATCH_SIZE;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___REQUESTS_PER_SECOND;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___MIN_REQUESTS_PER_SECOND;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___demo_mode;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___DEMO_MODE;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___ganache_fork;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___GANACHE_FORK;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___AIOHTTP_TIMEOUT;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___brownie_semaphore;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___BROWNIE_CALL_SEMAPHORE;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___BROWNIE_ENCODER_SEMAPHORE;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___COLLECTION_FACTOR;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___USE_FULL_REQUEST;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___DEBUG;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___EXPORT_STATS;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___COLLECT_STATS;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___STUCK_CALL_TIMEOUT;
-extern PyObject *CPyStatic_ENVIRONMENT_VARIABLES___method_semaphores;
-extern char CPyDef_ENVIRONMENT_VARIABLES_____top_level__(void);
 #endif
